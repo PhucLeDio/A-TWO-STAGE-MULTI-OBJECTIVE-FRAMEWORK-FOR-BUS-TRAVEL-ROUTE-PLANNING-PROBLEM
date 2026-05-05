@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_c225f8985a2deec0b97775fa9408a6ea {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; bottom: 10px; left: 10px; width: 300px; background: white;
+                border:2px solid gray; z-index:9999; font-size:14px; padding:10px; border-radius:10px;">
+        <b>Khách 4 | Tuyến k=7</b><br>
+        Điểm hài lòng: <b>30.5</b><br>
+        Thời gian: <b>355.8 phút</b><br>
+        Số điểm: <b>7</b><br>
+        Tổng đi bộ: <b>1044m</b> (trung bình 149m/điểm)
+    </div>
+    
+    
+            <div class="folium-map" id="map_c225f8985a2deec0b97775fa9408a6ea" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_c225f8985a2deec0b97775fa9408a6ea = L.map(
+                "map_c225f8985a2deec0b97775fa9408a6ea",
+                {
+                    center: [10.797825602945617, 106.63185086660174],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_58bc323542350e79cdf82de6bedd3f0d = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_58bc323542350e79cdf82de6bedd3f0d.addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+            var marker_08734c1ae7045eb34a10b29a011d0e71 = L.marker(
+                [10.797825602945617, 106.63185086660174],
+                {
+}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+            var icon_49ce4ff60f31f8f99dbf650c722e34a1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "user",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_76defcc65e7a44481888accb8f02cad1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_feb606099984ba05ebba77239abcf1ae = $(`<div id="html_feb606099984ba05ebba77239abcf1ae" style="width: 100.0%; height: 100.0%;"><b>Khách hàng 4</b><br>Bắt đầu hành trình</div>`)[0];
+                popup_76defcc65e7a44481888accb8f02cad1.setContent(html_feb606099984ba05ebba77239abcf1ae);
+            
+        
+
+        marker_08734c1ae7045eb34a10b29a011d0e71.bindPopup(popup_76defcc65e7a44481888accb8f02cad1)
+        ;
+
+        
+    
+    
+                marker_08734c1ae7045eb34a10b29a011d0e71.setIcon(icon_49ce4ff60f31f8f99dbf650c722e34a1);
+            
+    
+            var circle_marker_70d9921b762a7a3808e27e0382e3c803 = L.circleMarker(
+                [10.7981748, 106.6739986],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+        var popup_376eedd42982b35d5f028bc70939b821 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_933ac5841183d3ebeba13fbb0798dd43 = $(`<div id="html_933ac5841183d3ebeba13fbb0798dd43" style="width: 100.0%; height: 100.0%;"><b>1. Bếp vườn nhà Garden Farm</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Cổng Xe Lửa - 104 Nguyễn Văn Trỗi<br>Đi bộ: <span style='color:red'><b>151m</b></span></div>`)[0];
+                popup_376eedd42982b35d5f028bc70939b821.setContent(html_933ac5841183d3ebeba13fbb0798dd43);
+            
+        
+
+        circle_marker_70d9921b762a7a3808e27e0382e3c803.bindPopup(popup_376eedd42982b35d5f028bc70939b821)
+        ;
+
+        
+    
+    
+            var marker_84ef0a00f2d0b5db421dd3275c901f52 = L.marker(
+                [10.7968685, 106.6735953],
+                {
+}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+            var icon_d29b54f035c59f4f76981b12638fb366 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5af4e8fd2777e90f250e88a166510b39 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd39254f5da1e721ac2d60e9f9d0ffc5 = $(`<div id="html_fd39254f5da1e721ac2d60e9f9d0ffc5" style="width: 100.0%; height: 100.0%;">Trạm 244<br>Cổng Xe Lửa - 104 Nguyễn Văn Trỗi<br>→ Bếp vườn nhà Garden Farm</div>`)[0];
+                popup_5af4e8fd2777e90f250e88a166510b39.setContent(html_fd39254f5da1e721ac2d60e9f9d0ffc5);
+            
+        
+
+        marker_84ef0a00f2d0b5db421dd3275c901f52.bindPopup(popup_5af4e8fd2777e90f250e88a166510b39)
+        ;
+
+        
+    
+    
+                marker_84ef0a00f2d0b5db421dd3275c901f52.setIcon(icon_d29b54f035c59f4f76981b12638fb366);
+            
+    
+            var circle_marker_ca9cf1f284ae9ebe06396378c1805b87 = L.circleMarker(
+                [10.7809676, 106.6971598],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+        var popup_f915276f1b7b8b9f39382f70ea725b45 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_20d8f258f47c63e11c6fb4721f36ce99 = $(`<div id="html_20d8f258f47c63e11c6fb4721f36ce99" style="width: 100.0%; height: 100.0%;"><b>2. FSC GARDEN Restaurant & Coffee</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Nguyễn Thị Minh Khai - 184 Pasteur<br>Đi bộ: <span style='color:red'><b>134m</b></span></div>`)[0];
+                popup_f915276f1b7b8b9f39382f70ea725b45.setContent(html_20d8f258f47c63e11c6fb4721f36ce99);
+            
+        
+
+        circle_marker_ca9cf1f284ae9ebe06396378c1805b87.bindPopup(popup_f915276f1b7b8b9f39382f70ea725b45)
+        ;
+
+        
+    
+    
+            var marker_b6a83ad98bde1c6e2f2a18fb2aae0aaf = L.marker(
+                [10.7798416, 106.69671],
+                {
+}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+            var icon_40fe6057b06579853a4a012433ea4065 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a2d0ec1ed5b4aa47b058604c82320b49 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ec70597806493d9acfdb2f4de9224f0 = $(`<div id="html_0ec70597806493d9acfdb2f4de9224f0" style="width: 100.0%; height: 100.0%;">Trạm 674<br>Nguyễn Thị Minh Khai - 184 Pasteur<br>→ FSC GARDEN Restaurant & Coffee</div>`)[0];
+                popup_a2d0ec1ed5b4aa47b058604c82320b49.setContent(html_0ec70597806493d9acfdb2f4de9224f0);
+            
+        
+
+        marker_b6a83ad98bde1c6e2f2a18fb2aae0aaf.bindPopup(popup_a2d0ec1ed5b4aa47b058604c82320b49)
+        ;
+
+        
+    
+    
+                marker_b6a83ad98bde1c6e2f2a18fb2aae0aaf.setIcon(icon_40fe6057b06579853a4a012433ea4065);
+            
+    
+            var circle_marker_3c9a2321e2c2ecbd5ff435d36073305d = L.circleMarker(
+                [10.7797855, 106.6990189],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+        var popup_eea9c1a3bc7053508f1893464274f8f6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_be31ebbc7363807bf901ae81c92da25e = $(`<div id="html_be31ebbc7363807bf901ae81c92da25e" style="width: 100.0%; height: 100.0%;"><b>3. Notre Dame Cathedral of Saigon</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Nhà Thờ Đức Bà - 1 Công Xã Paris<br>Đi bộ: <span style='color:red'><b>70m</b></span></div>`)[0];
+                popup_eea9c1a3bc7053508f1893464274f8f6.setContent(html_be31ebbc7363807bf901ae81c92da25e);
+            
+        
+
+        circle_marker_3c9a2321e2c2ecbd5ff435d36073305d.bindPopup(popup_eea9c1a3bc7053508f1893464274f8f6)
+        ;
+
+        
+    
+    
+            var marker_3bf24b0af9b112b51b94eefd41addbdc = L.marker(
+                [10.7791605, 106.6991232],
+                {
+}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+            var icon_dd7d2d7f38c6926b63676532f19f3cb0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b95ee56387586f68230c988e359acb2b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0279f046f3273be1a0f893d1ea348800 = $(`<div id="html_0279f046f3273be1a0f893d1ea348800" style="width: 100.0%; height: 100.0%;">Trạm 479<br>Nhà Thờ Đức Bà - 1 Công Xã Paris<br>→ Notre Dame Cathedral of Saigon</div>`)[0];
+                popup_b95ee56387586f68230c988e359acb2b.setContent(html_0279f046f3273be1a0f893d1ea348800);
+            
+        
+
+        marker_3bf24b0af9b112b51b94eefd41addbdc.bindPopup(popup_b95ee56387586f68230c988e359acb2b)
+        ;
+
+        
+    
+    
+                marker_3bf24b0af9b112b51b94eefd41addbdc.setIcon(icon_dd7d2d7f38c6926b63676532f19f3cb0);
+            
+    
+            var circle_marker_85e2591e3693a6e5cd2f34cb426e82e8 = L.circleMarker(
+                [10.7727039, 106.7002091],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+        var popup_00c7daa93ef505635375f8384e6a822c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2b39314c64f41f1834b2272e047e00bc = $(`<div id="html_2b39314c64f41f1834b2272e047e00bc" style="width: 100.0%; height: 100.0%;"><b>4. Sài Gòn Square</b><br>Rating: 4.0 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Sài Gòn Square<br>Đi bộ: <span style='color:red'><b>0m</b></span></div>`)[0];
+                popup_00c7daa93ef505635375f8384e6a822c.setContent(html_2b39314c64f41f1834b2272e047e00bc);
+            
+        
+
+        circle_marker_85e2591e3693a6e5cd2f34cb426e82e8.bindPopup(popup_00c7daa93ef505635375f8384e6a822c)
+        ;
+
+        
+    
+    
+            var marker_afe485cb848715167184ec7ed0b5f84d = L.marker(
+                [10.7727039, 106.7002091],
+                {
+}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+            var icon_5ce93c86899128ed8c3e201fb6dcc724 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9616cdc20f59a4ed4b56cdc01204bcac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_47556cc5a047ff4ee77d5bcebb9254d1 = $(`<div id="html_47556cc5a047ff4ee77d5bcebb9254d1" style="width: 100.0%; height: 100.0%;">Trạm 887<br>Sài Gòn Square<br>→ Sài Gòn Square</div>`)[0];
+                popup_9616cdc20f59a4ed4b56cdc01204bcac.setContent(html_47556cc5a047ff4ee77d5bcebb9254d1);
+            
+        
+
+        marker_afe485cb848715167184ec7ed0b5f84d.bindPopup(popup_9616cdc20f59a4ed4b56cdc01204bcac)
+        ;
+
+        
+    
+    
+                marker_afe485cb848715167184ec7ed0b5f84d.setIcon(icon_5ce93c86899128ed8c3e201fb6dcc724);
+            
+    
+            var circle_marker_bca988ad7e181cd3e1053863cd4e4342 = L.circleMarker(
+                [10.7733994, 106.7016602],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+        var popup_6b8191f6b793e6fe7f0c6e4a7d4ba3b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a59ad1d0fca0f20fc7dd5b648dca6854 = $(`<div id="html_a59ad1d0fca0f20fc7dd5b648dca6854" style="width: 100.0%; height: 100.0%;"><b>5. SRI THENDAYUTHAPANI TEMPLE</b><br>Rating: 4.2 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Đền Thờ Ấn Giáo Pasteur - Đền Thờ Ấn Giáo - Pasteur<br>Đi bộ: <span style='color:red'><b>33m</b></span></div>`)[0];
+                popup_6b8191f6b793e6fe7f0c6e4a7d4ba3b5.setContent(html_a59ad1d0fca0f20fc7dd5b648dca6854);
+            
+        
+
+        circle_marker_bca988ad7e181cd3e1053863cd4e4342.bindPopup(popup_6b8191f6b793e6fe7f0c6e4a7d4ba3b5)
+        ;
+
+        
+    
+    
+            var marker_e0375e5f1486d4ddbca3bca3a9844bbb = L.marker(
+                [10.7735415, 106.7013888],
+                {
+}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+            var icon_2bf913d6c28330d8de9645d540ce53a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c67bc667e8c5dabf43a7fd82c37ef38b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_47a72ad754b3e3cf134ebbb0c1e4d74d = $(`<div id="html_47a72ad754b3e3cf134ebbb0c1e4d74d" style="width: 100.0%; height: 100.0%;">Trạm 82<br>Đền Thờ Ấn Giáo Pasteur - Đền Thờ Ấn Giáo - Pasteur<br>→ SRI THENDAYUTHAPANI TEMPLE</div>`)[0];
+                popup_c67bc667e8c5dabf43a7fd82c37ef38b.setContent(html_47a72ad754b3e3cf134ebbb0c1e4d74d);
+            
+        
+
+        marker_e0375e5f1486d4ddbca3bca3a9844bbb.bindPopup(popup_c67bc667e8c5dabf43a7fd82c37ef38b)
+        ;
+
+        
+    
+    
+                marker_e0375e5f1486d4ddbca3bca3a9844bbb.setIcon(icon_2bf913d6c28330d8de9645d540ce53a5);
+            
+    
+            var circle_marker_d7183aa1dece6d69835d81ae14a3dc4e = L.circleMarker(
+                [10.7878399, 106.7050918],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+        var popup_61861f27a1fdb779045ce5a1423d4db8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8bca53fa05682cb08c9f8e7be24eed1f = $(`<div id="html_8bca53fa05682cb08c9f8e7be24eed1f" style="width: 100.0%; height: 100.0%;"><b>6. Cổng 1</b><br>Rating: 4.2 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Cầu Thị Nghè - 1A Nguyễn Thị Minh Khai<br>Đi bộ: <span style='color:red'><b>296m</b></span></div>`)[0];
+                popup_61861f27a1fdb779045ce5a1423d4db8.setContent(html_8bca53fa05682cb08c9f8e7be24eed1f);
+            
+        
+
+        circle_marker_d7183aa1dece6d69835d81ae14a3dc4e.bindPopup(popup_61861f27a1fdb779045ce5a1423d4db8)
+        ;
+
+        
+    
+    
+            var marker_564038f409416c0bb2d380fc55f30612 = L.marker(
+                [10.7904929, 106.705396],
+                {
+}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+            var icon_0e139850c65ee7bee3ff2b02a76cd321 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_119155d93fab63129985d29891ac0ae7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_de4de1ac54e75fa5f4499bc619eeec6b = $(`<div id="html_de4de1ac54e75fa5f4499bc619eeec6b" style="width: 100.0%; height: 100.0%;">Trạm 916<br>Cầu Thị Nghè - 1A Nguyễn Thị Minh Khai<br>→ Cổng 1</div>`)[0];
+                popup_119155d93fab63129985d29891ac0ae7.setContent(html_de4de1ac54e75fa5f4499bc619eeec6b);
+            
+        
+
+        marker_564038f409416c0bb2d380fc55f30612.bindPopup(popup_119155d93fab63129985d29891ac0ae7)
+        ;
+
+        
+    
+    
+                marker_564038f409416c0bb2d380fc55f30612.setIcon(icon_0e139850c65ee7bee3ff2b02a76cd321);
+            
+    
+            var circle_marker_88b233d24eea39af68f6af75891ea841 = L.circleMarker(
+                [10.7872324, 106.7056702],
+                {"bubblingMouseEvents": true, "color": "#e377c2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e377c2", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+        var popup_05776c4d0d774811cf7d83ca4e61b460 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fb5fa37f11aa12b51f5be41ebe4a32a7 = $(`<div id="html_fb5fa37f11aa12b51f5be41ebe4a32a7" style="width: 100.0%; height: 100.0%;"><b>7. Temple of Hung King</b><br>Rating: 4.3 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Tttm Sài Gòn - 6 Tôn Đức Thắng<br>Đi bộ: <span style='color:red'><b>360m</b></span></div>`)[0];
+                popup_05776c4d0d774811cf7d83ca4e61b460.setContent(html_fb5fa37f11aa12b51f5be41ebe4a32a7);
+            
+        
+
+        circle_marker_88b233d24eea39af68f6af75891ea841.bindPopup(popup_05776c4d0d774811cf7d83ca4e61b460)
+        ;
+
+        
+    
+    
+            var marker_a875e925bd6f322cb6c908b7ba5c1c66 = L.marker(
+                [10.7842728, 106.704312],
+                {
+}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+            var icon_7e5e37c20a82e3c183b64b4de118457b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_917d7ca026360a4244bc42fcddadb974 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_07671fd42795b2ae7c7cafe641f607bd = $(`<div id="html_07671fd42795b2ae7c7cafe641f607bd" style="width: 100.0%; height: 100.0%;">Trạm 98<br>Tttm Sài Gòn - 6 Tôn Đức Thắng<br>→ Temple of Hung King</div>`)[0];
+                popup_917d7ca026360a4244bc42fcddadb974.setContent(html_07671fd42795b2ae7c7cafe641f607bd);
+            
+        
+
+        marker_a875e925bd6f322cb6c908b7ba5c1c66.bindPopup(popup_917d7ca026360a4244bc42fcddadb974)
+        ;
+
+        
+    
+    
+                marker_a875e925bd6f322cb6c908b7ba5c1c66.setIcon(icon_7e5e37c20a82e3c183b64b4de118457b);
+            
+    
+            var poly_line_f2bf91e6c01614409c64419adbd8dc8c = L.polyline(
+                [[10.797825602945617, 106.63185086660174], [10.7981748, 106.6739986], [10.7809676, 106.6971598], [10.7797855, 106.6990189], [10.7727039, 106.7002091], [10.7733994, 106.7016602], [10.7878399, 106.7050918], [10.7872324, 106.7056702]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_c225f8985a2deec0b97775fa9408a6ea);
+        
+    
+        var popup_0731c37d3ad6e377ec476203f1bf07f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00b2ddf4a80fbc8e7cebc695862fa533 = $(`<div id="html_00b2ddf4a80fbc8e7cebc695862fa533" style="width: 100.0%; height: 100.0%;">Tuyến đường tối ưu</div>`)[0];
+                popup_0731c37d3ad6e377ec476203f1bf07f8.setContent(html_00b2ddf4a80fbc8e7cebc695862fa533);
+            
+        
+
+        poly_line_f2bf91e6c01614409c64419adbd8dc8c.bindPopup(popup_0731c37d3ad6e377ec476203f1bf07f8)
+        ;
+
+        
+    
+</script>
+</html>

@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_af50a6961e4e4ce75ea1fe95b2b1ca9d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; bottom: 10px; left: 10px; width: 300px; background: white;
+                border:2px solid gray; z-index:9999; font-size:14px; padding:10px; border-radius:10px;">
+        <b>Khách 1 | Tuyến k=6</b><br>
+        Điểm hài lòng: <b>30.0</b><br>
+        Thời gian: <b>395.3 phút</b><br>
+        Số điểm: <b>6</b><br>
+        Tổng đi bộ: <b>1090m</b> (trung bình 181m/điểm)
+    </div>
+    
+    
+            <div class="folium-map" id="map_af50a6961e4e4ce75ea1fe95b2b1ca9d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_af50a6961e4e4ce75ea1fe95b2b1ca9d = L.map(
+                "map_af50a6961e4e4ce75ea1fe95b2b1ca9d",
+                {
+                    center: [10.768690215450157, 106.60308767414436],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_f635077c5573f7c22ab12a423aabb57c = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_f635077c5573f7c22ab12a423aabb57c.addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+            var marker_06c313298d2556644d863cd15583456d = L.marker(
+                [10.768690215450157, 106.60308767414436],
+                {
+}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+            var icon_0cd116927de9a8d6bea16ab2f1647382 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "user",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c42f2846dc1702892507ab9e36dad212 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31f4f996052bfd852ddfd5647efade35 = $(`<div id="html_31f4f996052bfd852ddfd5647efade35" style="width: 100.0%; height: 100.0%;"><b>Khách hàng 1</b><br>Bắt đầu hành trình</div>`)[0];
+                popup_c42f2846dc1702892507ab9e36dad212.setContent(html_31f4f996052bfd852ddfd5647efade35);
+            
+        
+
+        marker_06c313298d2556644d863cd15583456d.bindPopup(popup_c42f2846dc1702892507ab9e36dad212)
+        ;
+
+        
+    
+    
+                marker_06c313298d2556644d863cd15583456d.setIcon(icon_0cd116927de9a8d6bea16ab2f1647382);
+            
+    
+            var circle_marker_e822c0a6e71ba5c45d854ef62834fbc1 = L.circleMarker(
+                [10.7926678, 106.6692149],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+        var popup_2033a0b37a745c9f776b8d25e51155f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db9f67b411df051cc307c53dabf7db63 = $(`<div id="html_db9f67b411df051cc307c53dabf7db63" style="width: 100.0%; height: 100.0%;"><b>1. Sùng sơn từ</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Nhà Thờ Ba Chuông - 190 Lê Văn Sỹ<br>Đi bộ: <span style='color:red'><b>88m</b></span></div>`)[0];
+                popup_2033a0b37a745c9f776b8d25e51155f5.setContent(html_db9f67b411df051cc307c53dabf7db63);
+            
+        
+
+        circle_marker_e822c0a6e71ba5c45d854ef62834fbc1.bindPopup(popup_2033a0b37a745c9f776b8d25e51155f5)
+        ;
+
+        
+    
+    
+            var marker_63e497f16232fa253f0c45df18eb04cf = L.marker(
+                [10.793252, 106.669762],
+                {
+}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+            var icon_199af0e0900979e5d434ddb0ecf514be = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a43346d814292a5887c4c28f06b9f8f4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f9477528d6af8d2e2642fa0d45dca278 = $(`<div id="html_f9477528d6af8d2e2642fa0d45dca278" style="width: 100.0%; height: 100.0%;">Trạm 237<br>Nhà Thờ Ba Chuông - 190 Lê Văn Sỹ<br>→ Sùng sơn từ</div>`)[0];
+                popup_a43346d814292a5887c4c28f06b9f8f4.setContent(html_f9477528d6af8d2e2642fa0d45dca278);
+            
+        
+
+        marker_63e497f16232fa253f0c45df18eb04cf.bindPopup(popup_a43346d814292a5887c4c28f06b9f8f4)
+        ;
+
+        
+    
+    
+                marker_63e497f16232fa253f0c45df18eb04cf.setIcon(icon_199af0e0900979e5d434ddb0ecf514be);
+            
+    
+            var circle_marker_1328d2e65d44690a332a9f60f6b4d4f4 = L.circleMarker(
+                [10.7926678, 106.6692149],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+        var popup_bd1da3398ac0e60eb9ab68ca2423f96c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ebf1bf6ba39d693d2193f7ad83212dc = $(`<div id="html_9ebf1bf6ba39d693d2193f7ad83212dc" style="width: 100.0%; height: 100.0%;"><b>2. Sùng sơn từ</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Nhà Thờ Ba Chuông - 190 Lê Văn Sỹ<br>Đi bộ: <span style='color:red'><b>88m</b></span></div>`)[0];
+                popup_bd1da3398ac0e60eb9ab68ca2423f96c.setContent(html_9ebf1bf6ba39d693d2193f7ad83212dc);
+            
+        
+
+        circle_marker_1328d2e65d44690a332a9f60f6b4d4f4.bindPopup(popup_bd1da3398ac0e60eb9ab68ca2423f96c)
+        ;
+
+        
+    
+    
+            var marker_5be4439ed704bddbdce949827d45a366 = L.marker(
+                [10.793252, 106.669762],
+                {
+}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+            var icon_261b076f3dea1b645e6fb64b6c1732c0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_632b4afd7a062c6e7a3dc8eb60492571 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ade587e5275833722b12a4e26b52a41b = $(`<div id="html_ade587e5275833722b12a4e26b52a41b" style="width: 100.0%; height: 100.0%;">Trạm 237<br>Nhà Thờ Ba Chuông - 190 Lê Văn Sỹ<br>→ Sùng sơn từ</div>`)[0];
+                popup_632b4afd7a062c6e7a3dc8eb60492571.setContent(html_ade587e5275833722b12a4e26b52a41b);
+            
+        
+
+        marker_5be4439ed704bddbdce949827d45a366.bindPopup(popup_632b4afd7a062c6e7a3dc8eb60492571)
+        ;
+
+        
+    
+    
+                marker_5be4439ed704bddbdce949827d45a366.setIcon(icon_261b076f3dea1b645e6fb64b6c1732c0);
+            
+    
+            var circle_marker_5364f42f2e660ee301b5a5de45ff4631 = L.circleMarker(
+                [10.793702, 106.6723179],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+        var popup_decee6954114c7ee60e4e14ebadebc22 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_388c747affca58b5929e3ab9f48d5639 = $(`<div id="html_388c747affca58b5929e3ab9f48d5639" style="width: 100.0%; height: 100.0%;"><b>3. Sài Thành Tourist</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Nhà Thờ Ba Chuông - 183 Lê Văn Sỹ<br>Đi bộ: <span style='color:red'><b>232m</b></span></div>`)[0];
+                popup_decee6954114c7ee60e4e14ebadebc22.setContent(html_388c747affca58b5929e3ab9f48d5639);
+            
+        
+
+        circle_marker_5364f42f2e660ee301b5a5de45ff4631.bindPopup(popup_decee6954114c7ee60e4e14ebadebc22)
+        ;
+
+        
+    
+    
+            var marker_5f8c616617f225671ee8f7dad27168c1 = L.marker(
+                [10.7925421, 106.6705429],
+                {
+}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+            var icon_289ecfba234d89a6fd136507cc135bc9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_77432c63d2a76e9af3ddc53951d21f7d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed5cc7778e6638212f5b1684a3eed5e3 = $(`<div id="html_ed5cc7778e6638212f5b1684a3eed5e3" style="width: 100.0%; height: 100.0%;">Trạm 241<br>Nhà Thờ Ba Chuông - 183 Lê Văn Sỹ<br>→ Sài Thành Tourist</div>`)[0];
+                popup_77432c63d2a76e9af3ddc53951d21f7d.setContent(html_ed5cc7778e6638212f5b1684a3eed5e3);
+            
+        
+
+        marker_5f8c616617f225671ee8f7dad27168c1.bindPopup(popup_77432c63d2a76e9af3ddc53951d21f7d)
+        ;
+
+        
+    
+    
+                marker_5f8c616617f225671ee8f7dad27168c1.setIcon(icon_289ecfba234d89a6fd136507cc135bc9);
+            
+    
+            var circle_marker_3c01920163bfad075b22b0585e3ffd68 = L.circleMarker(
+                [10.7945372, 106.6724691],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+        var popup_498d815e3e57893297f70beffe2ed810 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_90ca9e7d5812114412964c4cc850481d = $(`<div id="html_90ca9e7d5812114412964c4cc850481d" style="width: 100.0%; height: 100.0%;"><b>4. THÔNG BỒN CẦU PHÚ NHUẬN</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>University of Economics HCMC - Campus H<br>Đi bộ: <span style='color:red'><b>169m</b></span></div>`)[0];
+                popup_498d815e3e57893297f70beffe2ed810.setContent(html_90ca9e7d5812114412964c4cc850481d);
+            
+        
+
+        circle_marker_3c01920163bfad075b22b0585e3ffd68.bindPopup(popup_498d815e3e57893297f70beffe2ed810)
+        ;
+
+        
+    
+    
+            var marker_7b04f24041bbdde03b0d7094b695a614 = L.marker(
+                [10.7960409, 106.6722079],
+                {
+}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+            var icon_f3d402f5ad0753bef705aa6416e20657 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_abaab62f022c685493aedf8f1299e2d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e390a45128eb9986b5dfb77f0cc4d856 = $(`<div id="html_e390a45128eb9986b5dfb77f0cc4d856" style="width: 100.0%; height: 100.0%;">Trạm 280<br>University of Economics HCMC - Campus H<br>→ THÔNG BỒN CẦU PHÚ NHUẬN</div>`)[0];
+                popup_abaab62f022c685493aedf8f1299e2d4.setContent(html_e390a45128eb9986b5dfb77f0cc4d856);
+            
+        
+
+        marker_7b04f24041bbdde03b0d7094b695a614.bindPopup(popup_abaab62f022c685493aedf8f1299e2d4)
+        ;
+
+        
+    
+    
+                marker_7b04f24041bbdde03b0d7094b695a614.setIcon(icon_f3d402f5ad0753bef705aa6416e20657);
+            
+    
+            var circle_marker_ad70370f6d9e1654cb651204edcf07de = L.circleMarker(
+                [10.837865, 106.6693513],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+        var popup_8efca168eef6ded2467768fb5a69264f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f7eaeba0df219a4daba339f4f2d3e58 = $(`<div id="html_0f7eaeba0df219a4daba339f4f2d3e58" style="width: 100.0%; height: 100.0%;"><b>5. Khu đô thị kiểu mẫu CityLand Park Hills Gò Vấp</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Lotte Mart - 286 Nguyễn Văn Lượng<br>Đi bộ: <span style='color:red'><b>183m</b></span></div>`)[0];
+                popup_8efca168eef6ded2467768fb5a69264f.setContent(html_0f7eaeba0df219a4daba339f4f2d3e58);
+            
+        
+
+        circle_marker_ad70370f6d9e1654cb651204edcf07de.bindPopup(popup_8efca168eef6ded2467768fb5a69264f)
+        ;
+
+        
+    
+    
+            var marker_c0ff032e18ed6af4663603069bba08d6 = L.marker(
+                [10.8387003, 106.6708007],
+                {
+}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+            var icon_45a858e3ca18313b3e6b5f43fc00c2eb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f02fa9a433690f1d8432b614b2506918 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b7ef6a25c18ba0a2a8bf36d2e6083800 = $(`<div id="html_b7ef6a25c18ba0a2a8bf36d2e6083800" style="width: 100.0%; height: 100.0%;">Trạm 518<br>Lotte Mart - 286 Nguyễn Văn Lượng<br>→ Khu đô thị kiểu mẫu CityLand Park Hills Gò Vấp</div>`)[0];
+                popup_f02fa9a433690f1d8432b614b2506918.setContent(html_b7ef6a25c18ba0a2a8bf36d2e6083800);
+            
+        
+
+        marker_c0ff032e18ed6af4663603069bba08d6.bindPopup(popup_f02fa9a433690f1d8432b614b2506918)
+        ;
+
+        
+    
+    
+                marker_c0ff032e18ed6af4663603069bba08d6.setIcon(icon_45a858e3ca18313b3e6b5f43fc00c2eb);
+            
+    
+            var circle_marker_30ad81ccd2e6cbbb28e07079ca403e96 = L.circleMarker(
+                [10.833359, 106.6844244],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+        var popup_2d8f9c4eff72fb45be1e8875452c8d8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83ee4138eb531bc3b5a9c5c98a524539 = $(`<div id="html_83ee4138eb531bc3b5a9c5c98a524539" style="width: 100.0%; height: 100.0%;"><b>6. 62/45 phạm huy thông phường 7 gò vấp việt nam</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Xp Garden - 211 Dương Quãng Hàm - Phường 01<br>Đi bộ: <span style='color:red'><b>330m</b></span></div>`)[0];
+                popup_2d8f9c4eff72fb45be1e8875452c8d8d.setContent(html_83ee4138eb531bc3b5a9c5c98a524539);
+            
+        
+
+        circle_marker_30ad81ccd2e6cbbb28e07079ca403e96.bindPopup(popup_2d8f9c4eff72fb45be1e8875452c8d8d)
+        ;
+
+        
+    
+    
+            var marker_27dd04487a3b5bd4ffde9899fa106565 = L.marker(
+                [10.836172, 106.683458],
+                {
+}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+            var icon_e3b8e2cf65938f9c87a235c13780e163 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bf6ab4da02da746eee88492b7f98fb7d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89e2b2581102dc9b894826809589781c = $(`<div id="html_89e2b2581102dc9b894826809589781c" style="width: 100.0%; height: 100.0%;">Trạm 508<br>Xp Garden - 211 Dương Quãng Hàm - Phường 01<br>→ 62/45 phạm huy thông phường 7 gò vấp việt nam</div>`)[0];
+                popup_bf6ab4da02da746eee88492b7f98fb7d.setContent(html_89e2b2581102dc9b894826809589781c);
+            
+        
+
+        marker_27dd04487a3b5bd4ffde9899fa106565.bindPopup(popup_bf6ab4da02da746eee88492b7f98fb7d)
+        ;
+
+        
+    
+    
+                marker_27dd04487a3b5bd4ffde9899fa106565.setIcon(icon_e3b8e2cf65938f9c87a235c13780e163);
+            
+    
+            var poly_line_50b1b84623f940afe5d83f9cee79b673 = L.polyline(
+                [[10.768690215450157, 106.60308767414436], [10.7926678, 106.6692149], [10.7926678, 106.6692149], [10.793702, 106.6723179], [10.7945372, 106.6724691], [10.837865, 106.6693513], [10.833359, 106.6844244]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_af50a6961e4e4ce75ea1fe95b2b1ca9d);
+        
+    
+        var popup_be2caa5056f0e8021de59a15c3c25878 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e296d20aefae73c244444a42994d14f9 = $(`<div id="html_e296d20aefae73c244444a42994d14f9" style="width: 100.0%; height: 100.0%;">Tuyến đường tối ưu</div>`)[0];
+                popup_be2caa5056f0e8021de59a15c3c25878.setContent(html_e296d20aefae73c244444a42994d14f9);
+            
+        
+
+        poly_line_50b1b84623f940afe5d83f9cee79b673.bindPopup(popup_be2caa5056f0e8021de59a15c3c25878)
+        ;
+
+        
+    
+</script>
+</html>

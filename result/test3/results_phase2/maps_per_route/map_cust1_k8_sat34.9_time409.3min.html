@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b0b0a7173bfd9da7f6f0dbe99127cf8f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; bottom: 10px; left: 10px; width: 300px; background: white;
+                border:2px solid gray; z-index:9999; font-size:14px; padding:10px; border-radius:10px;">
+        <b>Khách 1 | Tuyến k=8</b><br>
+        Điểm hài lòng: <b>34.9</b><br>
+        Thời gian: <b>409.3 phút</b><br>
+        Số điểm: <b>8</b><br>
+        Tổng đi bộ: <b>838m</b> (trung bình 104m/điểm)
+    </div>
+    
+    
+            <div class="folium-map" id="map_b0b0a7173bfd9da7f6f0dbe99127cf8f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b0b0a7173bfd9da7f6f0dbe99127cf8f = L.map(
+                "map_b0b0a7173bfd9da7f6f0dbe99127cf8f",
+                {
+                    center: [10.768690215450157, 106.60308767414436],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b63869177c6d635571da8775388f2b8e = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b63869177c6d635571da8775388f2b8e.addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+            var marker_2abe6c193bf697a914c740bb9a863529 = L.marker(
+                [10.768690215450157, 106.60308767414436],
+                {
+}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+            var icon_7636070b85fe379694d0e28d5265ee1d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "user",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ed67076685a503b25f29cad2dabc675b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86478aad03987a42f170d1e11588a030 = $(`<div id="html_86478aad03987a42f170d1e11588a030" style="width: 100.0%; height: 100.0%;"><b>Khách hàng 1</b><br>Bắt đầu hành trình</div>`)[0];
+                popup_ed67076685a503b25f29cad2dabc675b.setContent(html_86478aad03987a42f170d1e11588a030);
+            
+        
+
+        marker_2abe6c193bf697a914c740bb9a863529.bindPopup(popup_ed67076685a503b25f29cad2dabc675b)
+        ;
+
+        
+    
+    
+                marker_2abe6c193bf697a914c740bb9a863529.setIcon(icon_7636070b85fe379694d0e28d5265ee1d);
+            
+    
+            var circle_marker_373d7867195b86d854eb586373bf2f63 = L.circleMarker(
+                [10.7733728, 106.7038441],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+        var popup_83bb746f96e92d458fb0a3e3ae9699d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fb7ba77d706ceb6ec75664f97c139093 = $(`<div id="html_fb7ba77d706ceb6ec75664f97c139093" style="width: 100.0%; height: 100.0%;"><b>1. Saigon Garden</b><br>Rating: 4.2 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Nhà Hát Thành Phố - 127-129 - Đồng Khởi - Phường Bến Nghé<br>Đi bộ: <span style='color:red'><b>223m</b></span></div>`)[0];
+                popup_83bb746f96e92d458fb0a3e3ae9699d8.setContent(html_fb7ba77d706ceb6ec75664f97c139093);
+            
+        
+
+        circle_marker_373d7867195b86d854eb586373bf2f63.bindPopup(popup_83bb746f96e92d458fb0a3e3ae9699d8)
+        ;
+
+        
+    
+    
+            var marker_91a607727f4ac18d61847e775ad5996b = L.marker(
+                [10.775378, 106.7036766],
+                {
+}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+            var icon_d2421d192266726001489e95325a0929 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5dc55662a9dbb01781df4f02835a2818 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ae7532c53ea8fc864721d9367eaa699 = $(`<div id="html_0ae7532c53ea8fc864721d9367eaa699" style="width: 100.0%; height: 100.0%;">Trạm 183<br>Nhà Hát Thành Phố - 127-129 - Đồng Khởi - Phường Bến Nghé<br>→ Saigon Garden</div>`)[0];
+                popup_5dc55662a9dbb01781df4f02835a2818.setContent(html_0ae7532c53ea8fc864721d9367eaa699);
+            
+        
+
+        marker_91a607727f4ac18d61847e775ad5996b.bindPopup(popup_5dc55662a9dbb01781df4f02835a2818)
+        ;
+
+        
+    
+    
+                marker_91a607727f4ac18d61847e775ad5996b.setIcon(icon_d2421d192266726001489e95325a0929);
+            
+    
+            var circle_marker_c3384c6ccfc2f52f8595249770372869 = L.circleMarker(
+                [10.7754481, 106.7046511],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+        var popup_1ffc961fd13100cec88a82ed4ad23623 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2371381f633179a5f84210fbf074140 = $(`<div id="html_a2371381f633179a5f84210fbf074140" style="width: 100.0%; height: 100.0%;"><b>2. Apricot Gallery</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Hồ Chí Minh KháchSạn Sheraton Saigon<br>Đi bộ: <span style='color:red'><b>84m</b></span></div>`)[0];
+                popup_1ffc961fd13100cec88a82ed4ad23623.setContent(html_a2371381f633179a5f84210fbf074140);
+            
+        
+
+        circle_marker_c3384c6ccfc2f52f8595249770372869.bindPopup(popup_1ffc961fd13100cec88a82ed4ad23623)
+        ;
+
+        
+    
+    
+            var marker_9f3eac454249b952b53ed0bcb00c3517 = L.marker(
+                [10.775442, 106.7038809],
+                {
+}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+            var icon_95045c60bf648cc414bd005999fc047d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d01893fd645f67387b12d7680faa7280 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_141fdc38df54ea1443d888bcde0e68fa = $(`<div id="html_141fdc38df54ea1443d888bcde0e68fa" style="width: 100.0%; height: 100.0%;">Trạm 62<br>Hồ Chí Minh KháchSạn Sheraton Saigon<br>→ Apricot Gallery</div>`)[0];
+                popup_d01893fd645f67387b12d7680faa7280.setContent(html_141fdc38df54ea1443d888bcde0e68fa);
+            
+        
+
+        marker_9f3eac454249b952b53ed0bcb00c3517.bindPopup(popup_d01893fd645f67387b12d7680faa7280)
+        ;
+
+        
+    
+    
+                marker_9f3eac454249b952b53ed0bcb00c3517.setIcon(icon_95045c60bf648cc414bd005999fc047d);
+            
+    
+            var circle_marker_de8102169c8ae89c511e65faf742bf6e = L.circleMarker(
+                [10.7749171, 106.6968275],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+        var popup_69037be6fb269bb1541f1c0d2746757a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6873b1c0c20e8df7cd9edbf480730089 = $(`<div id="html_6873b1c0c20e8df7cd9edbf480730089" style="width: 100.0%; height: 100.0%;"><b>3. Garden View Court Suites Ho Chi Minh City</b><br>Rating: 4.3 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Thủ Khoa Huân - 55 57 Thủ Khoa Huân<br>Đi bộ: <span style='color:red'><b>60m</b></span></div>`)[0];
+                popup_69037be6fb269bb1541f1c0d2746757a.setContent(html_6873b1c0c20e8df7cd9edbf480730089);
+            
+        
+
+        circle_marker_de8102169c8ae89c511e65faf742bf6e.bindPopup(popup_69037be6fb269bb1541f1c0d2746757a)
+        ;
+
+        
+    
+    
+            var marker_8fec5d300922137a154b7c09d019dbad = L.marker(
+                [10.7744237, 106.6965858],
+                {
+}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+            var icon_b5743328ae82640c7966c255d1dc9ac6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2440104956ddbe7cdc8068d14119be07 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e71de4389992d9511528547402b07403 = $(`<div id="html_e71de4389992d9511528547402b07403" style="width: 100.0%; height: 100.0%;">Trạm 400<br>Thủ Khoa Huân - 55 57 Thủ Khoa Huân<br>→ Garden View Court Suites Ho Chi Minh City</div>`)[0];
+                popup_2440104956ddbe7cdc8068d14119be07.setContent(html_e71de4389992d9511528547402b07403);
+            
+        
+
+        marker_8fec5d300922137a154b7c09d019dbad.bindPopup(popup_2440104956ddbe7cdc8068d14119be07)
+        ;
+
+        
+    
+    
+                marker_8fec5d300922137a154b7c09d019dbad.setIcon(icon_b5743328ae82640c7966c255d1dc9ac6);
+            
+    
+            var circle_marker_e92c31e6a387b74b42f4857cfcd0e9fe = L.circleMarker(
+                [10.7964431, 106.6735687],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+        var popup_f193fabc3e788ad8eaf3451b1d3b7816 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed740eb4dd323b1a807cbe76fe2ecc8d = $(`<div id="html_ed740eb4dd323b1a807cbe76fe2ecc8d" style="width: 100.0%; height: 100.0%;"><b>4. Eastin Grand Hotel Saigon</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Hồ Chí Minh KháchSạn Eastin Grand Saigon<br>Đi bộ: <span style='color:red'><b>17m</b></span></div>`)[0];
+                popup_f193fabc3e788ad8eaf3451b1d3b7816.setContent(html_ed740eb4dd323b1a807cbe76fe2ecc8d);
+            
+        
+
+        circle_marker_e92c31e6a387b74b42f4857cfcd0e9fe.bindPopup(popup_f193fabc3e788ad8eaf3451b1d3b7816)
+        ;
+
+        
+    
+    
+            var marker_5753485471027befc71073aa2c120f3d = L.marker(
+                [10.796596, 106.673609],
+                {
+}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+            var icon_bdecd2da63a84be2f6308e8a9764e5e6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e34432176555c21a4367e85608cb22cb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac89e13b9344ba76265711bff84fc8a7 = $(`<div id="html_ac89e13b9344ba76265711bff84fc8a7" style="width: 100.0%; height: 100.0%;">Trạm 186<br>Hồ Chí Minh KháchSạn Eastin Grand Saigon<br>→ Eastin Grand Hotel Saigon</div>`)[0];
+                popup_e34432176555c21a4367e85608cb22cb.setContent(html_ac89e13b9344ba76265711bff84fc8a7);
+            
+        
+
+        marker_5753485471027befc71073aa2c120f3d.bindPopup(popup_e34432176555c21a4367e85608cb22cb)
+        ;
+
+        
+    
+    
+                marker_5753485471027befc71073aa2c120f3d.setIcon(icon_bdecd2da63a84be2f6308e8a9764e5e6);
+            
+    
+            var circle_marker_ea6579d07440036914cc996a18e4a095 = L.circleMarker(
+                [10.7966292, 106.6734626],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+        var popup_c679235811972eab077f634605ade04c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e01abfb0a73eec09fde141c78a8d14ca = $(`<div id="html_e01abfb0a73eec09fde141c78a8d14ca" style="width: 100.0%; height: 100.0%;"><b>5. Air Garden</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Hồ Chí Minh KháchSạn Eastin Grand Saigon<br>Đi bộ: <span style='color:red'><b>16m</b></span></div>`)[0];
+                popup_c679235811972eab077f634605ade04c.setContent(html_e01abfb0a73eec09fde141c78a8d14ca);
+            
+        
+
+        circle_marker_ea6579d07440036914cc996a18e4a095.bindPopup(popup_c679235811972eab077f634605ade04c)
+        ;
+
+        
+    
+    
+            var marker_22a85e866073a6be2cb39daf8f517fc9 = L.marker(
+                [10.796596, 106.673609],
+                {
+}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+            var icon_b5cf51aef905fab89acedcac1a31d383 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7aa4cf09d96e24f513909e74f0f1b742 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_40f79456992d4c83ef7f9282a8e9d5ec = $(`<div id="html_40f79456992d4c83ef7f9282a8e9d5ec" style="width: 100.0%; height: 100.0%;">Trạm 186<br>Hồ Chí Minh KháchSạn Eastin Grand Saigon<br>→ Air Garden</div>`)[0];
+                popup_7aa4cf09d96e24f513909e74f0f1b742.setContent(html_40f79456992d4c83ef7f9282a8e9d5ec);
+            
+        
+
+        marker_22a85e866073a6be2cb39daf8f517fc9.bindPopup(popup_7aa4cf09d96e24f513909e74f0f1b742)
+        ;
+
+        
+    
+    
+                marker_22a85e866073a6be2cb39daf8f517fc9.setIcon(icon_b5cf51aef905fab89acedcac1a31d383);
+            
+    
+            var circle_marker_0f1c06479e5d952711708603d051f2bb = L.circleMarker(
+                [10.7801753, 106.7045394],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+        var popup_6c158f259ca72f5d04f037f8ba8d98b4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b78bc7f889b1b50934b49af7ff0a1d8c = $(`<div id="html_b78bc7f889b1b50934b49af7ff0a1d8c" style="width: 100.0%; height: 100.0%;"><b>6. Akuruhi Supermarket</b><br>Rating: 4.3 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Chu Mạnh Trinh - Đối Diện 15 (Dd 15/3) - Lê Thánh Tôn<br>Đi bộ: <span style='color:red'><b>82m</b></span></div>`)[0];
+                popup_6c158f259ca72f5d04f037f8ba8d98b4.setContent(html_b78bc7f889b1b50934b49af7ff0a1d8c);
+            
+        
+
+        circle_marker_0f1c06479e5d952711708603d051f2bb.bindPopup(popup_6c158f259ca72f5d04f037f8ba8d98b4)
+        ;
+
+        
+    
+    
+            var marker_8fbc0c22359ba576caf4d3674adf36ea = L.marker(
+                [10.7808475, 106.7048665],
+                {
+}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+            var icon_c2f3868bf82355cc654143a35badf621 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9535456e82ae6028ad3546b01fbef205 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_750b2d1e4670e37abe51ee808daa6b16 = $(`<div id="html_750b2d1e4670e37abe51ee808daa6b16" style="width: 100.0%; height: 100.0%;">Trạm 328<br>Chu Mạnh Trinh - Đối Diện 15 (Dd 15/3) - Lê Thánh Tôn<br>→ Akuruhi Supermarket</div>`)[0];
+                popup_9535456e82ae6028ad3546b01fbef205.setContent(html_750b2d1e4670e37abe51ee808daa6b16);
+            
+        
+
+        marker_8fbc0c22359ba576caf4d3674adf36ea.bindPopup(popup_9535456e82ae6028ad3546b01fbef205)
+        ;
+
+        
+    
+    
+                marker_8fbc0c22359ba576caf4d3674adf36ea.setIcon(icon_c2f3868bf82355cc654143a35badf621);
+            
+    
+            var circle_marker_b2fc0c1d4262df3070451c7fe9415793 = L.circleMarker(
+                [10.7860624, 106.7078789],
+                {"bubblingMouseEvents": true, "color": "#e377c2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e377c2", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+        var popup_7fb3379e792d89480b4e5e34224dd57b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc24f4c280c5ee61c05be6fbcb6b5c21 = $(`<div id="html_cc24f4c280c5ee61c05be6fbcb6b5c21" style="width: 100.0%; height: 100.0%;"><b>7. Saigon Zoo - Khu Gấu Chó</b><br>Rating: 3.9 ★<br>Thời gian tham quan: 30 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Mầm Non Hoa Lư - 2A Nguyễn Hữu Cảnh<br>Đi bộ: <span style='color:red'><b>147m</b></span></div>`)[0];
+                popup_7fb3379e792d89480b4e5e34224dd57b.setContent(html_cc24f4c280c5ee61c05be6fbcb6b5c21);
+            
+        
+
+        circle_marker_b2fc0c1d4262df3070451c7fe9415793.bindPopup(popup_7fb3379e792d89480b4e5e34224dd57b)
+        ;
+
+        
+    
+    
+            var marker_4fa47b36aacaea8ff52f906c94be955e = L.marker(
+                [10.7849321, 106.7085864],
+                {
+}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+            var icon_272955b18dbef6b20de14c911259b9b5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_32eebc49372fddb75428263f2119ab24 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8c74f4d73c01a7e69f2d375b8a62f3b3 = $(`<div id="html_8c74f4d73c01a7e69f2d375b8a62f3b3" style="width: 100.0%; height: 100.0%;">Trạm 127<br>Mầm Non Hoa Lư - 2A Nguyễn Hữu Cảnh<br>→ Saigon Zoo - Khu Gấu Chó</div>`)[0];
+                popup_32eebc49372fddb75428263f2119ab24.setContent(html_8c74f4d73c01a7e69f2d375b8a62f3b3);
+            
+        
+
+        marker_4fa47b36aacaea8ff52f906c94be955e.bindPopup(popup_32eebc49372fddb75428263f2119ab24)
+        ;
+
+        
+    
+    
+                marker_4fa47b36aacaea8ff52f906c94be955e.setIcon(icon_272955b18dbef6b20de14c911259b9b5);
+            
+    
+            var circle_marker_666828a17ed71740c7594e2f4b0a8926 = L.circleMarker(
+                [10.7848869, 106.7105134],
+                {"bubblingMouseEvents": true, "color": "#7f7f7f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f7f", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+        var popup_25103b1c929ffa5575912741ff2f2ed0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_70f337638aa4643c064781e1e7d58787 = $(`<div id="html_70f337638aa4643c064781e1e7d58787" style="width: 100.0%; height: 100.0%;"><b>8. Công viên Vinhomes Bason</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Hồ Chí Minh Khu đô thị Vinhomes Golden River<br>Đi bộ: <span style='color:red'><b>209m</b></span></div>`)[0];
+                popup_25103b1c929ffa5575912741ff2f2ed0.setContent(html_70f337638aa4643c064781e1e7d58787);
+            
+        
+
+        circle_marker_666828a17ed71740c7594e2f4b0a8926.bindPopup(popup_25103b1c929ffa5575912741ff2f2ed0)
+        ;
+
+        
+    
+    
+            var marker_b66ea3e87cd7f14520244546e874b86c = L.marker(
+                [10.7867721, 106.7105949],
+                {
+}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+            var icon_00ac2b9e27f777d5b970c7e0d595c66a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_07921e58b529097c075b20168b0acce3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_215a283e6d12dd46b8baae55ee4eae4b = $(`<div id="html_215a283e6d12dd46b8baae55ee4eae4b" style="width: 100.0%; height: 100.0%;">Trạm 439<br>Hồ Chí Minh Khu đô thị Vinhomes Golden River<br>→ Công viên Vinhomes Bason</div>`)[0];
+                popup_07921e58b529097c075b20168b0acce3.setContent(html_215a283e6d12dd46b8baae55ee4eae4b);
+            
+        
+
+        marker_b66ea3e87cd7f14520244546e874b86c.bindPopup(popup_07921e58b529097c075b20168b0acce3)
+        ;
+
+        
+    
+    
+                marker_b66ea3e87cd7f14520244546e874b86c.setIcon(icon_00ac2b9e27f777d5b970c7e0d595c66a);
+            
+    
+            var poly_line_e2eba4e6c8d818614b6963c7b48d219c = L.polyline(
+                [[10.768690215450157, 106.60308767414436], [10.7733728, 106.7038441], [10.7754481, 106.7046511], [10.7749171, 106.6968275], [10.7964431, 106.6735687], [10.7966292, 106.6734626], [10.7801753, 106.7045394], [10.7860624, 106.7078789], [10.7848869, 106.7105134]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_b0b0a7173bfd9da7f6f0dbe99127cf8f);
+        
+    
+        var popup_4a1ae4b2198ff19cfb224f83f5cd4dc9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9350fb3620d3609e99c3fbad306ab66 = $(`<div id="html_d9350fb3620d3609e99c3fbad306ab66" style="width: 100.0%; height: 100.0%;">Tuyến đường tối ưu</div>`)[0];
+                popup_4a1ae4b2198ff19cfb224f83f5cd4dc9.setContent(html_d9350fb3620d3609e99c3fbad306ab66);
+            
+        
+
+        poly_line_e2eba4e6c8d818614b6963c7b48d219c.bindPopup(popup_4a1ae4b2198ff19cfb224f83f5cd4dc9)
+        ;
+
+        
+    
+</script>
+</html>

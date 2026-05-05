@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d7657a8e215084179feebf6e8d2d6ba2 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; bottom: 10px; left: 10px; width: 300px; background: white;
+                border:2px solid gray; z-index:9999; font-size:14px; padding:10px; border-radius:10px;">
+        <b>Khách 8 | Tuyến k=6</b><br>
+        Điểm hài lòng: <b>23.9</b><br>
+        Thời gian: <b>275.8 phút</b><br>
+        Số điểm: <b>6</b><br>
+        Tổng đi bộ: <b>879m</b> (trung bình 146m/điểm)
+    </div>
+    
+    
+            <div class="folium-map" id="map_d7657a8e215084179feebf6e8d2d6ba2" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d7657a8e215084179feebf6e8d2d6ba2 = L.map(
+                "map_d7657a8e215084179feebf6e8d2d6ba2",
+                {
+                    center: [10.83260289895074, 106.67871346474485],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_72cda0c2152aa8cb0382bb23e4b9a71a = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_72cda0c2152aa8cb0382bb23e4b9a71a.addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+            var marker_12ed3dbf47733591a0203508bc146964 = L.marker(
+                [10.83260289895074, 106.67871346474485],
+                {
+}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+            var icon_c100de8602a924272b830ea9e6e1e912 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "user",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_673c416cb51cc26cddf0f2406a6b4e8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_42fe961a897e935e9eaa8c3026fb7a4b = $(`<div id="html_42fe961a897e935e9eaa8c3026fb7a4b" style="width: 100.0%; height: 100.0%;"><b>Khách hàng 8</b><br>Bắt đầu hành trình</div>`)[0];
+                popup_673c416cb51cc26cddf0f2406a6b4e8e.setContent(html_42fe961a897e935e9eaa8c3026fb7a4b);
+            
+        
+
+        marker_12ed3dbf47733591a0203508bc146964.bindPopup(popup_673c416cb51cc26cddf0f2406a6b4e8e)
+        ;
+
+        
+    
+    
+                marker_12ed3dbf47733591a0203508bc146964.setIcon(icon_c100de8602a924272b830ea9e6e1e912);
+            
+    
+            var circle_marker_08682da3009d1e1d4d2f344a7677c67f = L.circleMarker(
+                [10.8338635, 106.6847945],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+        var popup_f82c92df9498a2311215e72814b598d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e5d79ea10f4469e0e49fe6b5254a1ca = $(`<div id="html_3e5d79ea10f4469e0e49fe6b5254a1ca" style="width: 100.0%; height: 100.0%;"><b>1. Điểm uống trà nói chuyện vui</b><br>Rating: 4.6 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Xp Garden - 211 Dương Quãng Hàm - Phường 01<br>Đi bộ: <span style='color:red'><b>295m</b></span></div>`)[0];
+                popup_f82c92df9498a2311215e72814b598d4.setContent(html_3e5d79ea10f4469e0e49fe6b5254a1ca);
+            
+        
+
+        circle_marker_08682da3009d1e1d4d2f344a7677c67f.bindPopup(popup_f82c92df9498a2311215e72814b598d4)
+        ;
+
+        
+    
+    
+            var marker_b971651dc7312ab3553708cbbdb72278 = L.marker(
+                [10.836172, 106.683458],
+                {
+}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+            var icon_11d8dca168f5bc25edf50e4117e3d544 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aa9ac1e22fa61421ccb4fc7c540db973 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_434c8a16830ead198e7ba9cc17eac33f = $(`<div id="html_434c8a16830ead198e7ba9cc17eac33f" style="width: 100.0%; height: 100.0%;">Trạm 508<br>Xp Garden - 211 Dương Quãng Hàm - Phường 01<br>→ Điểm uống trà nói chuyện vui</div>`)[0];
+                popup_aa9ac1e22fa61421ccb4fc7c540db973.setContent(html_434c8a16830ead198e7ba9cc17eac33f);
+            
+        
+
+        marker_b971651dc7312ab3553708cbbdb72278.bindPopup(popup_aa9ac1e22fa61421ccb4fc7c540db973)
+        ;
+
+        
+    
+    
+                marker_b971651dc7312ab3553708cbbdb72278.setIcon(icon_11d8dca168f5bc25edf50e4117e3d544);
+            
+    
+            var circle_marker_c9568dfe9ea2ceb1c02d57f728d7b20b = L.circleMarker(
+                [10.8298572, 106.6856776],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+        var popup_95461ad9a95c79be778fdc85debd7a4a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2e62a2f2ac100b27f19a02c792cff529 = $(`<div id="html_2e62a2f2ac100b27f19a02c792cff529" style="width: 100.0%; height: 100.0%;"><b>2. Công viên Khu nhà ở Quân đội</b><br>Rating: 4.1 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Pccc Quận Gò Vấp - B2 15-17 - Phan Văn Trị<br>Đi bộ: <span style='color:red'><b>173m</b></span></div>`)[0];
+                popup_95461ad9a95c79be778fdc85debd7a4a.setContent(html_2e62a2f2ac100b27f19a02c792cff529);
+            
+        
+
+        circle_marker_c9568dfe9ea2ceb1c02d57f728d7b20b.bindPopup(popup_95461ad9a95c79be778fdc85debd7a4a)
+        ;
+
+        
+    
+    
+            var marker_6bf94c230a27ef1c7e658d77316e6bb1 = L.marker(
+                [10.8286159, 106.6847177],
+                {
+}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+            var icon_9aab9ed424605c9d6b3e5feb81cba861 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6f9c1402cc7f0783355c6f63d6ec4429 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8a811b391ec7226f618daed96ce36f66 = $(`<div id="html_8a811b391ec7226f618daed96ce36f66" style="width: 100.0%; height: 100.0%;">Trạm 202<br>Pccc Quận Gò Vấp - B2 15-17 - Phan Văn Trị<br>→ Công viên Khu nhà ở Quân đội</div>`)[0];
+                popup_6f9c1402cc7f0783355c6f63d6ec4429.setContent(html_8a811b391ec7226f618daed96ce36f66);
+            
+        
+
+        marker_6bf94c230a27ef1c7e658d77316e6bb1.bindPopup(popup_6f9c1402cc7f0783355c6f63d6ec4429)
+        ;
+
+        
+    
+    
+                marker_6bf94c230a27ef1c7e658d77316e6bb1.setIcon(icon_9aab9ed424605c9d6b3e5feb81cba861);
+            
+    
+            var circle_marker_65a6bbb656d33fc7e142b5b4c0d354d8 = L.circleMarker(
+                [10.7881609, 106.693773],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+        var popup_bc0af24a1cad771bc325165385061eb5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f221139c05486da53d42bdc4408d265b = $(`<div id="html_f221139c05486da53d42bdc4408d265b" style="width: 100.0%; height: 100.0%;"><b>3. Le Van Tam Park</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Công Viên Lê Văn Tám - 179 181 - Điện Biên Phủ<br>Đi bộ: <span style='color:red'><b>141m</b></span></div>`)[0];
+                popup_bc0af24a1cad771bc325165385061eb5.setContent(html_f221139c05486da53d42bdc4408d265b);
+            
+        
+
+        circle_marker_65a6bbb656d33fc7e142b5b4c0d354d8.bindPopup(popup_bc0af24a1cad771bc325165385061eb5)
+        ;
+
+        
+    
+    
+            var marker_3c93f2bde13f32ad9243fb1a50dd12ef = L.marker(
+                [10.7870237, 106.6943544],
+                {
+}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+            var icon_59560c6730160af17f898aca8b6ac9fc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_36d477253e2e9ae560d8e36c9051c053 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_910aa45c133e7a56863903aae28bcd5d = $(`<div id="html_910aa45c133e7a56863903aae28bcd5d" style="width: 100.0%; height: 100.0%;">Trạm 544<br>Công Viên Lê Văn Tám - 179 181 - Điện Biên Phủ<br>→ Le Van Tam Park</div>`)[0];
+                popup_36d477253e2e9ae560d8e36c9051c053.setContent(html_910aa45c133e7a56863903aae28bcd5d);
+            
+        
+
+        marker_3c93f2bde13f32ad9243fb1a50dd12ef.bindPopup(popup_36d477253e2e9ae560d8e36c9051c053)
+        ;
+
+        
+    
+    
+                marker_3c93f2bde13f32ad9243fb1a50dd12ef.setIcon(icon_59560c6730160af17f898aca8b6ac9fc);
+            
+    
+            var circle_marker_4f27dbeaae687b85ae7366c91d3190d2 = L.circleMarker(
+                [10.7764705, 106.697364],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+        var popup_62fcb60fef84ca7bed5b5fc731d11869 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e4b6e5876b852cd5b3a22d693dd41e8 = $(`<div id="html_4e4b6e5876b852cd5b3a22d693dd41e8" style="width: 100.0%; height: 100.0%;"><b>4. Ticket office of the independence palace</b><br>Rating: 3.0 ★<br>Thời gian tham quan: 30 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Tòa Án Nhân Dân Thành Phố - 131 Nam Kỳ Khởi Nghĩa<br>Đi bộ: <span style='color:red'><b>155m</b></span></div>`)[0];
+                popup_62fcb60fef84ca7bed5b5fc731d11869.setContent(html_4e4b6e5876b852cd5b3a22d693dd41e8);
+            
+        
+
+        circle_marker_4f27dbeaae687b85ae7366c91d3190d2.bindPopup(popup_62fcb60fef84ca7bed5b5fc731d11869)
+        ;
+
+        
+    
+    
+            var marker_8024cd022a0a7f78b209696ceb62ee1c = L.marker(
+                [10.77605, 106.698719],
+                {
+}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+            var icon_412d220888fff589aee0d17d21ffd7ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b3757ba14ca9f78705fac2dcc32c6bc5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bef4606df5ff39fb1e9fc0b7a855b55e = $(`<div id="html_bef4606df5ff39fb1e9fc0b7a855b55e" style="width: 100.0%; height: 100.0%;">Trạm 61<br>Tòa Án Nhân Dân Thành Phố - 131 Nam Kỳ Khởi Nghĩa<br>→ Ticket office of the independence palace</div>`)[0];
+                popup_b3757ba14ca9f78705fac2dcc32c6bc5.setContent(html_bef4606df5ff39fb1e9fc0b7a855b55e);
+            
+        
+
+        marker_8024cd022a0a7f78b209696ceb62ee1c.bindPopup(popup_b3757ba14ca9f78705fac2dcc32c6bc5)
+        ;
+
+        
+    
+    
+                marker_8024cd022a0a7f78b209696ceb62ee1c.setIcon(icon_412d220888fff589aee0d17d21ffd7ab);
+            
+    
+            var circle_marker_88db7eaad8fccf60b6df639430f5524f = L.circleMarker(
+                [10.7720706, 106.6983101],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+        var popup_ce03ad4c771a009d39988379d1ea6968 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_38a1849d048fb4220651bf81adfc33cd = $(`<div id="html_38a1849d048fb4220651bf81adfc33cd" style="width: 100.0%; height: 100.0%;"><b>5. Ben Thanh Mart</b><br>Rating: 3.7 ★<br>Thời gian tham quan: 30 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Chợ Bến Thành<br>Đi bộ: <span style='color:red'><b>57m</b></span></div>`)[0];
+                popup_ce03ad4c771a009d39988379d1ea6968.setContent(html_38a1849d048fb4220651bf81adfc33cd);
+            
+        
+
+        circle_marker_88db7eaad8fccf60b6df639430f5524f.bindPopup(popup_ce03ad4c771a009d39988379d1ea6968)
+        ;
+
+        
+    
+    
+            var marker_633360ce165b1282c18d44ebb53e47d2 = L.marker(
+                [10.7716015, 106.6985288],
+                {
+}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+            var icon_3434035280a7d0c1dd2a63acde159e4b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c0dee0ce17a131e1f466ab5caeadf780 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e58b263d8f13fec509d53315564e89a = $(`<div id="html_8e58b263d8f13fec509d53315564e89a" style="width: 100.0%; height: 100.0%;">Trạm 529<br>Chợ Bến Thành<br>→ Ben Thanh Mart</div>`)[0];
+                popup_c0dee0ce17a131e1f466ab5caeadf780.setContent(html_8e58b263d8f13fec509d53315564e89a);
+            
+        
+
+        marker_633360ce165b1282c18d44ebb53e47d2.bindPopup(popup_c0dee0ce17a131e1f466ab5caeadf780)
+        ;
+
+        
+    
+    
+                marker_633360ce165b1282c18d44ebb53e47d2.setIcon(icon_3434035280a7d0c1dd2a63acde159e4b);
+            
+    
+            var circle_marker_7ff33a2fe31b48604381bc4d2868bf7b = L.circleMarker(
+                [10.7804736, 106.7001639],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+        var popup_611aa851c2c9c0e5ddbf5e0a8267f8ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af5e369a418c89399ce6168dd7759f5e = $(`<div id="html_af5e369a418c89399ce6168dd7759f5e" style="width: 100.0%; height: 100.0%;"><b>6. Russian Market, Ho Chi Minh</b><br>Rating: 4.1 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Hồ Chí Minh KháchSạn InterContinental Saigon Residences<br>Đi bộ: <span style='color:red'><b>58m</b></span></div>`)[0];
+                popup_611aa851c2c9c0e5ddbf5e0a8267f8ba.setContent(html_af5e369a418c89399ce6168dd7759f5e);
+            
+        
+
+        circle_marker_7ff33a2fe31b48604381bc4d2868bf7b.bindPopup(popup_611aa851c2c9c0e5ddbf5e0a8267f8ba)
+        ;
+
+        
+    
+    
+            var marker_a2b540d9c93034f7b140e0366906f8a1 = L.marker(
+                [10.7809257, 106.7004409],
+                {
+}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+            var icon_7f7b5efdc7d10485a52e465742c09d24 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dc04aa3e2087511edf25deb7ef9545b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_87ed1193f651555a7a63607eb91d9324 = $(`<div id="html_87ed1193f651555a7a63607eb91d9324" style="width: 100.0%; height: 100.0%;">Trạm 922<br>Hồ Chí Minh KháchSạn InterContinental Saigon Residences<br>→ Russian Market, Ho Chi Minh</div>`)[0];
+                popup_dc04aa3e2087511edf25deb7ef9545b6.setContent(html_87ed1193f651555a7a63607eb91d9324);
+            
+        
+
+        marker_a2b540d9c93034f7b140e0366906f8a1.bindPopup(popup_dc04aa3e2087511edf25deb7ef9545b6)
+        ;
+
+        
+    
+    
+                marker_a2b540d9c93034f7b140e0366906f8a1.setIcon(icon_7f7b5efdc7d10485a52e465742c09d24);
+            
+    
+            var poly_line_ccf9cffd5dcdaa0e2df93ca9fdedcf56 = L.polyline(
+                [[10.83260289895074, 106.67871346474485], [10.8338635, 106.6847945], [10.8298572, 106.6856776], [10.7881609, 106.693773], [10.7764705, 106.697364], [10.7720706, 106.6983101], [10.7804736, 106.7001639]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_d7657a8e215084179feebf6e8d2d6ba2);
+        
+    
+        var popup_179ff4d059caf9767ae2d672d6ab561e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3fcc1ca81b49791234390e8fcd515027 = $(`<div id="html_3fcc1ca81b49791234390e8fcd515027" style="width: 100.0%; height: 100.0%;">Tuyến đường tối ưu</div>`)[0];
+                popup_179ff4d059caf9767ae2d672d6ab561e.setContent(html_3fcc1ca81b49791234390e8fcd515027);
+            
+        
+
+        poly_line_ccf9cffd5dcdaa0e2df93ca9fdedcf56.bindPopup(popup_179ff4d059caf9767ae2d672d6ab561e)
+        ;
+
+        
+    
+</script>
+</html>

@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a2b878457e458c3500e7f0fe0d759486 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; bottom: 10px; left: 10px; width: 300px; background: white;
+                border:2px solid gray; z-index:9999; font-size:14px; padding:10px; border-radius:10px;">
+        <b>Khách 4 | Tuyến k=8</b><br>
+        Điểm hài lòng: <b>36.7</b><br>
+        Thời gian: <b>447.8 phút</b><br>
+        Số điểm: <b>8</b><br>
+        Tổng đi bộ: <b>1528m</b> (trung bình 191m/điểm)
+    </div>
+    
+    
+            <div class="folium-map" id="map_a2b878457e458c3500e7f0fe0d759486" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a2b878457e458c3500e7f0fe0d759486 = L.map(
+                "map_a2b878457e458c3500e7f0fe0d759486",
+                {
+                    center: [10.797825602945617, 106.63185086660174],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d635d1eb7aa35e4491bc86405d3cfaef = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d635d1eb7aa35e4491bc86405d3cfaef.addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+            var marker_96938410f064a6db304c16509c7d75f0 = L.marker(
+                [10.797825602945617, 106.63185086660174],
+                {
+}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+            var icon_b10d5de94372ea602b767e723e8e12e6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "user",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9fa74d6226163d9933a6bad9ecc9c0f4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_85c8bf4d20b99ade1a7b0616ef237993 = $(`<div id="html_85c8bf4d20b99ade1a7b0616ef237993" style="width: 100.0%; height: 100.0%;"><b>Khách hàng 4</b><br>Bắt đầu hành trình</div>`)[0];
+                popup_9fa74d6226163d9933a6bad9ecc9c0f4.setContent(html_85c8bf4d20b99ade1a7b0616ef237993);
+            
+        
+
+        marker_96938410f064a6db304c16509c7d75f0.bindPopup(popup_9fa74d6226163d9933a6bad9ecc9c0f4)
+        ;
+
+        
+    
+    
+                marker_96938410f064a6db304c16509c7d75f0.setIcon(icon_b10d5de94372ea602b767e723e8e12e6);
+            
+    
+            var circle_marker_8e5c892d270dd2f347191b62bf0d1bf9 = L.circleMarker(
+                [10.791693, 106.682587],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+        var popup_9a432a0873657534dfd3e0e1d267962b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5297f7e59f2b9f67c40e58b8151d6056 = $(`<div id="html_5297f7e59f2b9f67c40e58b8151d6056" style="width: 100.0%; height: 100.0%;"><b>1. Viewpoint Kênh Nhiêu Lộc</b><br>Rating: 4.5 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Lý Chính Thắng - 288 B7 - Nam Kỳ Khởi Nghĩa<br>Đi bộ: <span style='color:red'><b>364m</b></span></div>`)[0];
+                popup_9a432a0873657534dfd3e0e1d267962b.setContent(html_5297f7e59f2b9f67c40e58b8151d6056);
+            
+        
+
+        circle_marker_8e5c892d270dd2f347191b62bf0d1bf9.bindPopup(popup_9a432a0873657534dfd3e0e1d267962b)
+        ;
+
+        
+    
+    
+            var marker_606735ed1f3cf4b684f022b0a1794df5 = L.marker(
+                [10.7891884, 106.6847393],
+                {
+}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+            var icon_f3383cdc841ddf3e2a5a10351190c323 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6fb4dd3b5af139f65d50ae8fa63913cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0891e38db431bbed49eb856d7ffd3335 = $(`<div id="html_0891e38db431bbed49eb856d7ffd3335" style="width: 100.0%; height: 100.0%;">Trạm 859<br>Lý Chính Thắng - 288 B7 - Nam Kỳ Khởi Nghĩa<br>→ Viewpoint Kênh Nhiêu Lộc</div>`)[0];
+                popup_6fb4dd3b5af139f65d50ae8fa63913cc.setContent(html_0891e38db431bbed49eb856d7ffd3335);
+            
+        
+
+        marker_606735ed1f3cf4b684f022b0a1794df5.bindPopup(popup_6fb4dd3b5af139f65d50ae8fa63913cc)
+        ;
+
+        
+    
+    
+                marker_606735ed1f3cf4b684f022b0a1794df5.setIcon(icon_f3383cdc841ddf3e2a5a10351190c323);
+            
+    
+            var circle_marker_94d57a6d1039c8e472c18cdc464c1fa5 = L.circleMarker(
+                [10.7943052, 106.6837092],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+        var popup_a109d78940c802fbf1ecefb9ea2e412b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2e534d905b4de8d9e3431071b62792bd = $(`<div id="html_2e534d905b4de8d9e3431071b62792bd" style="width: 100.0%; height: 100.0%;"><b>2. Dolphin Tour CN Hồ Chí Minh</b><br>Rating: 4.7 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Chợ Phú Nhuận - 158 160 - Phan Đình Phùng<br>Đi bộ: <span style='color:red'><b>113m</b></span></div>`)[0];
+                popup_a109d78940c802fbf1ecefb9ea2e412b.setContent(html_2e534d905b4de8d9e3431071b62792bd);
+            
+        
+
+        circle_marker_94d57a6d1039c8e472c18cdc464c1fa5.bindPopup(popup_a109d78940c802fbf1ecefb9ea2e412b)
+        ;
+
+        
+    
+    
+            var marker_8a7e8ddd6c23b0a614daddb6af868a18 = L.marker(
+                [10.795062, 106.683018],
+                {
+}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+            var icon_294c043bd455aac2b78514bf288915a9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_570483221f34197da3a1f4aa9a93aa82 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aecc2db35d636b025bad265d92ea5f4a = $(`<div id="html_aecc2db35d636b025bad265d92ea5f4a" style="width: 100.0%; height: 100.0%;">Trạm 307<br>Chợ Phú Nhuận - 158 160 - Phan Đình Phùng<br>→ Dolphin Tour CN Hồ Chí Minh</div>`)[0];
+                popup_570483221f34197da3a1f4aa9a93aa82.setContent(html_aecc2db35d636b025bad265d92ea5f4a);
+            
+        
+
+        marker_8a7e8ddd6c23b0a614daddb6af868a18.bindPopup(popup_570483221f34197da3a1f4aa9a93aa82)
+        ;
+
+        
+    
+    
+                marker_8a7e8ddd6c23b0a614daddb6af868a18.setIcon(icon_294c043bd455aac2b78514bf288915a9);
+            
+    
+            var circle_marker_da8aa9f17a9727dfa0fb2b38992faa9b = L.circleMarker(
+                [10.7932998, 106.6886882],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+        var popup_4871875b56b505cf594200667f310202 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e0e71e8d00d643e785ef1c5f7133e09 = $(`<div id="html_4e0e71e8d00d643e785ef1c5f7133e09" style="width: 100.0%; height: 100.0%;"><b>3. Vintage store - Have a good day</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Trần Quang Khải - 423 A Hai Bà Trưng - Phường 08<br>Đi bộ: <span style='color:red'><b>281m</b></span></div>`)[0];
+                popup_4871875b56b505cf594200667f310202.setContent(html_4e0e71e8d00d643e785ef1c5f7133e09);
+            
+        
+
+        circle_marker_da8aa9f17a9727dfa0fb2b38992faa9b.bindPopup(popup_4871875b56b505cf594200667f310202)
+        ;
+
+        
+    
+    
+            var marker_642d55d65d382de985f54d01464dc3f5 = L.marker(
+                [10.7908266, 106.6881378],
+                {
+}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+            var icon_e2b0e65eea3233102df3df81f7bbc6e6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0447d43d471c371a47a97612c760a962 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c9c866c359a438e5bf4ed50c27b6fdd6 = $(`<div id="html_c9c866c359a438e5bf4ed50c27b6fdd6" style="width: 100.0%; height: 100.0%;">Trạm 858<br>Trần Quang Khải - 423 A Hai Bà Trưng - Phường 08<br>→ Vintage store - Have a good day</div>`)[0];
+                popup_0447d43d471c371a47a97612c760a962.setContent(html_c9c866c359a438e5bf4ed50c27b6fdd6);
+            
+        
+
+        marker_642d55d65d382de985f54d01464dc3f5.bindPopup(popup_0447d43d471c371a47a97612c760a962)
+        ;
+
+        
+    
+    
+                marker_642d55d65d382de985f54d01464dc3f5.setIcon(icon_e2b0e65eea3233102df3df81f7bbc6e6);
+            
+    
+            var circle_marker_0aec6d904c9c8885a331a12548365d41 = L.circleMarker(
+                [10.7884646, 106.6975431],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+        var popup_3e0f2d3524e44ff00c607495bd50a4cb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_804959007a128b1edaa1aa4af4187a2d = $(`<div id="html_804959007a128b1edaa1aa4af4187a2d" style="width: 100.0%; height: 100.0%;"><b>4. GALERIE QUYNH CONTEMPORARY ART</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Công Viên Lê Văn Tám - 179 181 - Điện Biên Phủ<br>Đi bộ: <span style='color:red'><b>383m</b></span></div>`)[0];
+                popup_3e0f2d3524e44ff00c607495bd50a4cb.setContent(html_804959007a128b1edaa1aa4af4187a2d);
+            
+        
+
+        circle_marker_0aec6d904c9c8885a331a12548365d41.bindPopup(popup_3e0f2d3524e44ff00c607495bd50a4cb)
+        ;
+
+        
+    
+    
+            var marker_ac76998c6dd507cc0338dd4758b85162 = L.marker(
+                [10.7870237, 106.6943544],
+                {
+}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+            var icon_ef97021a172b2392886626872eb66451 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_59ceba3dd01205ff0a216e73d3c26571 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a8a8afe0f5fa078a7461968eed6be4b9 = $(`<div id="html_a8a8afe0f5fa078a7461968eed6be4b9" style="width: 100.0%; height: 100.0%;">Trạm 544<br>Công Viên Lê Văn Tám - 179 181 - Điện Biên Phủ<br>→ GALERIE QUYNH CONTEMPORARY ART</div>`)[0];
+                popup_59ceba3dd01205ff0a216e73d3c26571.setContent(html_a8a8afe0f5fa078a7461968eed6be4b9);
+            
+        
+
+        marker_ac76998c6dd507cc0338dd4758b85162.bindPopup(popup_59ceba3dd01205ff0a216e73d3c26571)
+        ;
+
+        
+    
+    
+                marker_ac76998c6dd507cc0338dd4758b85162.setIcon(icon_ef97021a172b2392886626872eb66451);
+            
+    
+            var circle_marker_cff74bf7e368c27fb9a1f60b0e0a2025 = L.circleMarker(
+                [10.7918926, 106.7045846],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+        var popup_909c885028b732bf2875545c2085a0d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e38263b7c85c21c5ebb9a547eb3ed02 = $(`<div id="html_0e38263b7c85c21c5ebb9a547eb3ed02" style="width: 100.0%; height: 100.0%;"><b>5. Thang Loi Supermarket Jobs</b><br>Rating: 4.3 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Cầu Thị Nghè - 1A Nguyễn Thị Minh Khai<br>Đi bộ: <span style='color:red'><b>179m</b></span></div>`)[0];
+                popup_909c885028b732bf2875545c2085a0d2.setContent(html_0e38263b7c85c21c5ebb9a547eb3ed02);
+            
+        
+
+        circle_marker_cff74bf7e368c27fb9a1f60b0e0a2025.bindPopup(popup_909c885028b732bf2875545c2085a0d2)
+        ;
+
+        
+    
+    
+            var marker_3cc41432bf2332da9208274c97030244 = L.marker(
+                [10.7904929, 106.705396],
+                {
+}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+            var icon_debe7ffeb04b10cf89211f6d3482511e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f43f45deeb5d6c6b8cd842dcfeee5e3e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7581d5840d9cf7f49b7c6e110131076 = $(`<div id="html_e7581d5840d9cf7f49b7c6e110131076" style="width: 100.0%; height: 100.0%;">Trạm 916<br>Cầu Thị Nghè - 1A Nguyễn Thị Minh Khai<br>→ Thang Loi Supermarket Jobs</div>`)[0];
+                popup_f43f45deeb5d6c6b8cd842dcfeee5e3e.setContent(html_e7581d5840d9cf7f49b7c6e110131076);
+            
+        
+
+        marker_3cc41432bf2332da9208274c97030244.bindPopup(popup_f43f45deeb5d6c6b8cd842dcfeee5e3e)
+        ;
+
+        
+    
+    
+                marker_3cc41432bf2332da9208274c97030244.setIcon(icon_debe7ffeb04b10cf89211f6d3482511e);
+            
+    
+            var circle_marker_58ee01d77e00f7ef7668771199a753bb = L.circleMarker(
+                [10.7723301, 106.6955458],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+        var popup_798769661c242671e1ce8927414aafcb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8089ed9061ef5a00fe49d7020bec482f = $(`<div id="html_8089ed9061ef5a00fe49d7020bec482f" style="width: 100.0%; height: 100.0%;"><b>6. Bảo tháp Đền Bà</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Trạm 8 Chợ Bến Thành - Bus 2 tầng City Sightseeing Saigon<br>Đi bộ: <span style='color:red'><b>26m</b></span></div>`)[0];
+                popup_798769661c242671e1ce8927414aafcb.setContent(html_8089ed9061ef5a00fe49d7020bec482f);
+            
+        
+
+        circle_marker_58ee01d77e00f7ef7668771199a753bb.bindPopup(popup_798769661c242671e1ce8927414aafcb)
+        ;
+
+        
+    
+    
+            var marker_e6de7193c722ea48542c68566f6a13c2 = L.marker(
+                [10.7724187, 106.6957726],
+                {
+}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+            var icon_e315260cb062309d6e8b74facfdf4c9a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_70a4c3b8fba0bf354a7aa0253de3c365 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03e3948685e0865c7171230cb961f3df = $(`<div id="html_03e3948685e0865c7171230cb961f3df" style="width: 100.0%; height: 100.0%;">Trạm 852<br>Trạm 8 Chợ Bến Thành - Bus 2 tầng City Sightseeing Saigon<br>→ Bảo tháp Đền Bà</div>`)[0];
+                popup_70a4c3b8fba0bf354a7aa0253de3c365.setContent(html_03e3948685e0865c7171230cb961f3df);
+            
+        
+
+        marker_e6de7193c722ea48542c68566f6a13c2.bindPopup(popup_70a4c3b8fba0bf354a7aa0253de3c365)
+        ;
+
+        
+    
+    
+                marker_e6de7193c722ea48542c68566f6a13c2.setIcon(icon_e315260cb062309d6e8b74facfdf4c9a);
+            
+    
+            var circle_marker_b62c501166089fc3b5c70586bd4d4c0c = L.circleMarker(
+                [10.7705648, 106.6943777],
+                {"bubblingMouseEvents": true, "color": "#e377c2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e377c2", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+        var popup_52842a74ee7b5e8ad960883e6ae415c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ec89bdf5a9d90335f61a0425e417d11 = $(`<div id="html_8ec89bdf5a9d90335f61a0425e417d11" style="width: 100.0%; height: 100.0%;"><b>7. Chill Skybar & Dining</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Hồ Chí Minh KháchSạn New World Saigon<br>Đi bộ: <span style='color:red'><b>72m</b></span></div>`)[0];
+                popup_52842a74ee7b5e8ad960883e6ae415c6.setContent(html_8ec89bdf5a9d90335f61a0425e417d11);
+            
+        
+
+        circle_marker_b62c501166089fc3b5c70586bd4d4c0c.bindPopup(popup_52842a74ee7b5e8ad960883e6ae415c6)
+        ;
+
+        
+    
+    
+            var marker_85f0fafaec112ff8e60e6f5a2f28559f = L.marker(
+                [10.7710939, 106.694768],
+                {
+}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+            var icon_2698cef178ebb5bbfa684b4b0428c9be = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2a78ef1f5502f30be571cd128bf6b63f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ddd1be351323b962b8b1385ac6d2ec7a = $(`<div id="html_ddd1be351323b962b8b1385ac6d2ec7a" style="width: 100.0%; height: 100.0%;">Trạm 63<br>Hồ Chí Minh KháchSạn New World Saigon<br>→ Chill Skybar & Dining</div>`)[0];
+                popup_2a78ef1f5502f30be571cd128bf6b63f.setContent(html_ddd1be351323b962b8b1385ac6d2ec7a);
+            
+        
+
+        marker_85f0fafaec112ff8e60e6f5a2f28559f.bindPopup(popup_2a78ef1f5502f30be571cd128bf6b63f)
+        ;
+
+        
+    
+    
+                marker_85f0fafaec112ff8e60e6f5a2f28559f.setIcon(icon_2698cef178ebb5bbfa684b4b0428c9be);
+            
+    
+            var circle_marker_b9f72337042fb47a2e47202fc9009b7b = L.circleMarker(
+                [10.7700162, 106.6991857],
+                {"bubblingMouseEvents": true, "color": "#7f7f7f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f7f", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+        var popup_8449bb0d92edb695ceb526f8a534c66c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_37474b14bd7905a4821b08f0ed7e263c = $(`<div id="html_37474b14bd7905a4821b08f0ed7e263c" style="width: 100.0%; height: 100.0%;"><b>8. Ho Chi Minh City Fine Arts Museum</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>44 Nguyễn Thái Bình Quận 1<br>Đi bộ: <span style='color:red'><b>110m</b></span></div>`)[0];
+                popup_8449bb0d92edb695ceb526f8a534c66c.setContent(html_37474b14bd7905a4821b08f0ed7e263c);
+            
+        
+
+        circle_marker_b9f72337042fb47a2e47202fc9009b7b.bindPopup(popup_8449bb0d92edb695ceb526f8a534c66c)
+        ;
+
+        
+    
+    
+            var marker_92c89b59709e8088adbaaf03b9403d92 = L.marker(
+                [10.76963, 106.70012],
+                {
+}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+            var icon_911333360dd209cb44f4fb90d022ef76 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e65b01d28c388a1c2c1452b39598f590 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9aa8b0a9046ff3c4ed3d32d886358817 = $(`<div id="html_9aa8b0a9046ff3c4ed3d32d886358817" style="width: 100.0%; height: 100.0%;">Trạm 537<br>44 Nguyễn Thái Bình Quận 1<br>→ Ho Chi Minh City Fine Arts Museum</div>`)[0];
+                popup_e65b01d28c388a1c2c1452b39598f590.setContent(html_9aa8b0a9046ff3c4ed3d32d886358817);
+            
+        
+
+        marker_92c89b59709e8088adbaaf03b9403d92.bindPopup(popup_e65b01d28c388a1c2c1452b39598f590)
+        ;
+
+        
+    
+    
+                marker_92c89b59709e8088adbaaf03b9403d92.setIcon(icon_911333360dd209cb44f4fb90d022ef76);
+            
+    
+            var poly_line_cf37ec5831afa304cdfa586741822f5c = L.polyline(
+                [[10.797825602945617, 106.63185086660174], [10.791693, 106.682587], [10.7943052, 106.6837092], [10.7932998, 106.6886882], [10.7884646, 106.6975431], [10.7918926, 106.7045846], [10.7723301, 106.6955458], [10.7705648, 106.6943777], [10.7700162, 106.6991857]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_a2b878457e458c3500e7f0fe0d759486);
+        
+    
+        var popup_2b34cea80fc8f8d9d70bf2b1bd912e26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94a5cefc5691b18a97308a258cddfe8a = $(`<div id="html_94a5cefc5691b18a97308a258cddfe8a" style="width: 100.0%; height: 100.0%;">Tuyến đường tối ưu</div>`)[0];
+                popup_2b34cea80fc8f8d9d70bf2b1bd912e26.setContent(html_94a5cefc5691b18a97308a258cddfe8a);
+            
+        
+
+        poly_line_cf37ec5831afa304cdfa586741822f5c.bindPopup(popup_2b34cea80fc8f8d9d70bf2b1bd912e26)
+        ;
+
+        
+    
+</script>
+</html>

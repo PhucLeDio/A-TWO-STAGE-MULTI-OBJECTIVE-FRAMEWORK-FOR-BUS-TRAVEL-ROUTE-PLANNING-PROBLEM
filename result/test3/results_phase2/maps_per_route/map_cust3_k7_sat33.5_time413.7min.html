@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b4be0ab5a9107ebc7f94cdded60fe71c {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; bottom: 10px; left: 10px; width: 300px; background: white;
+                border:2px solid gray; z-index:9999; font-size:14px; padding:10px; border-radius:10px;">
+        <b>Khách 3 | Tuyến k=7</b><br>
+        Điểm hài lòng: <b>33.5</b><br>
+        Thời gian: <b>413.7 phút</b><br>
+        Số điểm: <b>7</b><br>
+        Tổng đi bộ: <b>1393m</b> (trung bình 199m/điểm)
+    </div>
+    
+    
+            <div class="folium-map" id="map_b4be0ab5a9107ebc7f94cdded60fe71c" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b4be0ab5a9107ebc7f94cdded60fe71c = L.map(
+                "map_b4be0ab5a9107ebc7f94cdded60fe71c",
+                {
+                    center: [10.815159212435482, 106.72486639612006],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_dd25bd18767a1f906f2d4cbb6dc582ba = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_dd25bd18767a1f906f2d4cbb6dc582ba.addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+            var marker_12821b6a416ba5989b4a01c5c3e9ec36 = L.marker(
+                [10.815159212435482, 106.72486639612006],
+                {
+}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+            var icon_d249f108d8726d4d577fdd62542ae361 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "user",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_60afe8a392221efa46afd78cf545e5a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_96b9fb9681cf5c501b2419858b14613a = $(`<div id="html_96b9fb9681cf5c501b2419858b14613a" style="width: 100.0%; height: 100.0%;"><b>Khách hàng 3</b><br>Bắt đầu hành trình</div>`)[0];
+                popup_60afe8a392221efa46afd78cf545e5a4.setContent(html_96b9fb9681cf5c501b2419858b14613a);
+            
+        
+
+        marker_12821b6a416ba5989b4a01c5c3e9ec36.bindPopup(popup_60afe8a392221efa46afd78cf545e5a4)
+        ;
+
+        
+    
+    
+                marker_12821b6a416ba5989b4a01c5c3e9ec36.setIcon(icon_d249f108d8726d4d577fdd62542ae361);
+            
+    
+            var circle_marker_ee37d9bdf8eb44b8c5b7fb7c806a3b43 = L.circleMarker(
+                [10.8305504, 106.7588818],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+        var popup_244adedd2c6a6498c104df8ccf3e74cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec597a594f24ce6568e0885845274876 = $(`<div id="html_ec597a594f24ce6568e0885845274876" style="width: 100.0%; height: 100.0%;"><b>1. Binh Tho Temple</b><br>Rating: 4.7 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Chùa Sùng Đức - Đối Diện 50 - Đường Số 3 - Phường Trường Thọ<br>Đi bộ: <span style='color:red'><b>435m</b></span></div>`)[0];
+                popup_244adedd2c6a6498c104df8ccf3e74cf.setContent(html_ec597a594f24ce6568e0885845274876);
+            
+        
+
+        circle_marker_ee37d9bdf8eb44b8c5b7fb7c806a3b43.bindPopup(popup_244adedd2c6a6498c104df8ccf3e74cf)
+        ;
+
+        
+    
+    
+            var marker_2dc10a990a144f665f4d9166ed3e8aa2 = L.marker(
+                [10.8342836, 106.7600906],
+                {
+}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+            var icon_96def946ea5d11cf14f552820f676902 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_856f19ff1e4515b564afd97dc300ca44 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c5633075a0dc8a3e566aac0b54cebfb2 = $(`<div id="html_c5633075a0dc8a3e566aac0b54cebfb2" style="width: 100.0%; height: 100.0%;">Trạm 12<br>Chùa Sùng Đức - Đối Diện 50 - Đường Số 3 - Phường Trường Thọ<br>→ Binh Tho Temple</div>`)[0];
+                popup_856f19ff1e4515b564afd97dc300ca44.setContent(html_c5633075a0dc8a3e566aac0b54cebfb2);
+            
+        
+
+        marker_2dc10a990a144f665f4d9166ed3e8aa2.bindPopup(popup_856f19ff1e4515b564afd97dc300ca44)
+        ;
+
+        
+    
+    
+                marker_2dc10a990a144f665f4d9166ed3e8aa2.setIcon(icon_96def946ea5d11cf14f552820f676902);
+            
+    
+            var circle_marker_fc91fe9d419a7b6443344f16156c04c8 = L.circleMarker(
+                [10.8566984, 106.7646115],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+        var popup_bdceea60bbe3880a706e9a3943053f47 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_20f057cc818833ee39ee81d166c0b7f4 = $(`<div id="html_20f057cc818833ee39ee81d166c0b7f4" style="width: 100.0%; height: 100.0%;"><b>2. Fun Studio Thủ Đức</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Đại Học Ngân Hàng - 216 Hoàng Diệu 2 - Phường Linh Trung<br>Đi bộ: <span style='color:red'><b>177m</b></span></div>`)[0];
+                popup_bdceea60bbe3880a706e9a3943053f47.setContent(html_20f057cc818833ee39ee81d166c0b7f4);
+            
+        
+
+        circle_marker_fc91fe9d419a7b6443344f16156c04c8.bindPopup(popup_bdceea60bbe3880a706e9a3943053f47)
+        ;
+
+        
+    
+    
+            var marker_9ade30f0b2c1fde5828c814bc700c112 = L.marker(
+                [10.8577955, 106.7634357],
+                {
+}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+            var icon_123548a973f433ce60f024068f50d706 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7f1036c4e4d70ddcce11eef27c90a29d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1ccd537e5dba93dc320b725f2cf54719 = $(`<div id="html_1ccd537e5dba93dc320b725f2cf54719" style="width: 100.0%; height: 100.0%;">Trạm 904<br>Đại Học Ngân Hàng - 216 Hoàng Diệu 2 - Phường Linh Trung<br>→ Fun Studio Thủ Đức</div>`)[0];
+                popup_7f1036c4e4d70ddcce11eef27c90a29d.setContent(html_1ccd537e5dba93dc320b725f2cf54719);
+            
+        
+
+        marker_9ade30f0b2c1fde5828c814bc700c112.bindPopup(popup_7f1036c4e4d70ddcce11eef27c90a29d)
+        ;
+
+        
+    
+    
+                marker_9ade30f0b2c1fde5828c814bc700c112.setIcon(icon_123548a973f433ce60f024068f50d706);
+            
+    
+            var circle_marker_c1b8baa33aae2042b7fc199e65daf974 = L.circleMarker(
+                [10.842358, 106.7686669],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+        var popup_79944d96dd3ea0d2e410be9d9dd23e7d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f74c3aa8c5ef15a9f305830151df84bc = $(`<div id="html_f74c3aa8c5ef15a9f305830151df84bc" style="width: 100.0%; height: 100.0%;"><b>3. Hội Mỹ Thuật TP.HCM (cơ sở II)</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>UBND Quận 9 - 126 Xa Lộ Hà Nội - Phường Bình Thọ<br>Đi bộ: <span style='color:red'><b>149m</b></span></div>`)[0];
+                popup_79944d96dd3ea0d2e410be9d9dd23e7d.setContent(html_f74c3aa8c5ef15a9f305830151df84bc);
+            
+        
+
+        circle_marker_c1b8baa33aae2042b7fc199e65daf974.bindPopup(popup_79944d96dd3ea0d2e410be9d9dd23e7d)
+        ;
+
+        
+    
+    
+            var marker_5a97482b4f348917b08c93b026b63bc7 = L.marker(
+                [10.8410246, 106.7688152],
+                {
+}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+            var icon_5593186c73694182334c8cfabcdc69d8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_358a324d8c5b1316410477aa6e9052e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d262150c65bad9c2e017e1bfbad7486 = $(`<div id="html_3d262150c65bad9c2e017e1bfbad7486" style="width: 100.0%; height: 100.0%;">Trạm 767<br>UBND Quận 9 - 126 Xa Lộ Hà Nội - Phường Bình Thọ<br>→ Hội Mỹ Thuật TP.HCM (cơ sở II)</div>`)[0];
+                popup_358a324d8c5b1316410477aa6e9052e0.setContent(html_3d262150c65bad9c2e017e1bfbad7486);
+            
+        
+
+        marker_5a97482b4f348917b08c93b026b63bc7.bindPopup(popup_358a324d8c5b1316410477aa6e9052e0)
+        ;
+
+        
+    
+    
+                marker_5a97482b4f348917b08c93b026b63bc7.setIcon(icon_5593186c73694182334c8cfabcdc69d8);
+            
+    
+            var circle_marker_21e026ded6e08be0a72f3a8676c5d652 = L.circleMarker(
+                [10.839146, 106.7661457],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+        var popup_2e29403a84e6cc7809e9eff66d58f80d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_279f7f7d124ee95f0ce9a7d603fce1bb = $(`<div id="html_279f7f7d124ee95f0ce9a7d603fce1bb" style="width: 100.0%; height: 100.0%;"><b>4. Tu viện Quảng Đức</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Tu Viện Quảng Đức - Đặng Văn Bi - Phường Bình Thọ<br>Đi bộ: <span style='color:red'><b>30m</b></span></div>`)[0];
+                popup_2e29403a84e6cc7809e9eff66d58f80d.setContent(html_279f7f7d124ee95f0ce9a7d603fce1bb);
+            
+        
+
+        circle_marker_21e026ded6e08be0a72f3a8676c5d652.bindPopup(popup_2e29403a84e6cc7809e9eff66d58f80d)
+        ;
+
+        
+    
+    
+            var marker_f14aaf7a6c8f492969add73c2291c2e6 = L.marker(
+                [10.839349, 106.766338],
+                {
+}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+            var icon_10c7f24ea6fd56aad747e30057e727c9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4fa2c9550a461b5df88fa1e0d5bfa2ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6676c894a22e3abeed57729acbc9916 = $(`<div id="html_f6676c894a22e3abeed57729acbc9916" style="width: 100.0%; height: 100.0%;">Trạm 350<br>Tu Viện Quảng Đức - Đặng Văn Bi - Phường Bình Thọ<br>→ Tu viện Quảng Đức</div>`)[0];
+                popup_4fa2c9550a461b5df88fa1e0d5bfa2ba.setContent(html_f6676c894a22e3abeed57729acbc9916);
+            
+        
+
+        marker_f14aaf7a6c8f492969add73c2291c2e6.bindPopup(popup_4fa2c9550a461b5df88fa1e0d5bfa2ba)
+        ;
+
+        
+    
+    
+                marker_f14aaf7a6c8f492969add73c2291c2e6.setIcon(icon_10c7f24ea6fd56aad747e30057e727c9);
+            
+    
+            var circle_marker_b2919f0608431d7f3550f49b6af6e84e = L.circleMarker(
+                [10.8343362, 106.7625876],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+        var popup_c4b42e5bc83600b1af619cc210ea9ae7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f17b4ec00d42a7445a3b355ff97f4b2 = $(`<div id="html_7f17b4ec00d42a7445a3b355ff97f4b2" style="width: 100.0%; height: 100.0%;"><b>5. La La Coffee</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Bình Thái Metro Station<br>Đi bộ: <span style='color:red'><b>230m</b></span></div>`)[0];
+                popup_c4b42e5bc83600b1af619cc210ea9ae7.setContent(html_7f17b4ec00d42a7445a3b355ff97f4b2);
+            
+        
+
+        circle_marker_b2919f0608431d7f3550f49b6af6e84e.bindPopup(popup_c4b42e5bc83600b1af619cc210ea9ae7)
+        ;
+
+        
+    
+    
+            var marker_cdaf3ca1b608da5fac162a378805649d = L.marker(
+                [10.8326952, 106.7638729],
+                {
+}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+            var icon_d573ba4b3a5b5f0a3818f25732cbfbe0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2bdbb0db2104485d4107f4ceea991422 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e481c6778c63ec9c32eb04c112fda2cc = $(`<div id="html_e481c6778c63ec9c32eb04c112fda2cc" style="width: 100.0%; height: 100.0%;">Trạm 181<br>Bình Thái Metro Station<br>→ La La Coffee</div>`)[0];
+                popup_2bdbb0db2104485d4107f4ceea991422.setContent(html_e481c6778c63ec9c32eb04c112fda2cc);
+            
+        
+
+        marker_cdaf3ca1b608da5fac162a378805649d.bindPopup(popup_2bdbb0db2104485d4107f4ceea991422)
+        ;
+
+        
+    
+    
+                marker_cdaf3ca1b608da5fac162a378805649d.setIcon(icon_d573ba4b3a5b5f0a3818f25732cbfbe0);
+            
+    
+            var circle_marker_b7e2a8851b25e093610d2325adcf79c1 = L.circleMarker(
+                [10.8342017, 106.7621256],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+        var popup_1dd6871bbe5668826c59e52e1e4e6dac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2d25f2cc01b988f5f70be02515073f0 = $(`<div id="html_a2d25f2cc01b988f5f70be02515073f0" style="width: 100.0%; height: 100.0%;"><b>6. Lavita Garden Apartment, Block B</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Chùa Sùng Đức - Đối Diện 39-41 - Đường Số 3 - Phường Trường Thọ<br>Đi bộ: <span style='color:red'><b>186m</b></span></div>`)[0];
+                popup_1dd6871bbe5668826c59e52e1e4e6dac.setContent(html_a2d25f2cc01b988f5f70be02515073f0);
+            
+        
+
+        circle_marker_b7e2a8851b25e093610d2325adcf79c1.bindPopup(popup_1dd6871bbe5668826c59e52e1e4e6dac)
+        ;
+
+        
+    
+    
+            var marker_2781c0ab0c856c6604ad05926cc8240c = L.marker(
+                [10.8341687, 106.7604203],
+                {
+}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+            var icon_8b58109c9aa0cb5926b80c427b8805a2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c2ee38dc1797536ebd057b35962a383c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac0ed3408ca0ed80b21358e186892207 = $(`<div id="html_ac0ed3408ca0ed80b21358e186892207" style="width: 100.0%; height: 100.0%;">Trạm 13<br>Chùa Sùng Đức - Đối Diện 39-41 - Đường Số 3 - Phường Trường Thọ<br>→ Lavita Garden Apartment, Block B</div>`)[0];
+                popup_c2ee38dc1797536ebd057b35962a383c.setContent(html_ac0ed3408ca0ed80b21358e186892207);
+            
+        
+
+        marker_2781c0ab0c856c6604ad05926cc8240c.bindPopup(popup_c2ee38dc1797536ebd057b35962a383c)
+        ;
+
+        
+    
+    
+                marker_2781c0ab0c856c6604ad05926cc8240c.setIcon(icon_8b58109c9aa0cb5926b80c427b8805a2);
+            
+    
+            var circle_marker_15dc6ee82a086e81b71b95964ccbf7bc = L.circleMarker(
+                [10.8342408, 106.7621236],
+                {"bubblingMouseEvents": true, "color": "#e377c2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e377c2", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+        var popup_a2f6e7b5110d7e99095f4c2523efb9dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7cf14496163b1301ff5b74b50b2106b1 = $(`<div id="html_7cf14496163b1301ff5b74b50b2106b1" style="width: 100.0%; height: 100.0%;"><b>7. Khu liên hợp Lavita Garden</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Chùa Sùng Đức - Đối Diện 39-41 - Đường Số 3 - Phường Trường Thọ<br>Đi bộ: <span style='color:red'><b>186m</b></span></div>`)[0];
+                popup_a2f6e7b5110d7e99095f4c2523efb9dc.setContent(html_7cf14496163b1301ff5b74b50b2106b1);
+            
+        
+
+        circle_marker_15dc6ee82a086e81b71b95964ccbf7bc.bindPopup(popup_a2f6e7b5110d7e99095f4c2523efb9dc)
+        ;
+
+        
+    
+    
+            var marker_5c5dd754f14940b5c5f9a8685dadb43f = L.marker(
+                [10.8341687, 106.7604203],
+                {
+}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+            var icon_91f5a2e6d631fde06b4154ede290fe4f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5c7b1701141284e94605a7525ad68ba3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fa62e245317faae3e7eb9bedcead4ce2 = $(`<div id="html_fa62e245317faae3e7eb9bedcead4ce2" style="width: 100.0%; height: 100.0%;">Trạm 13<br>Chùa Sùng Đức - Đối Diện 39-41 - Đường Số 3 - Phường Trường Thọ<br>→ Khu liên hợp Lavita Garden</div>`)[0];
+                popup_5c7b1701141284e94605a7525ad68ba3.setContent(html_fa62e245317faae3e7eb9bedcead4ce2);
+            
+        
+
+        marker_5c5dd754f14940b5c5f9a8685dadb43f.bindPopup(popup_5c7b1701141284e94605a7525ad68ba3)
+        ;
+
+        
+    
+    
+                marker_5c5dd754f14940b5c5f9a8685dadb43f.setIcon(icon_91f5a2e6d631fde06b4154ede290fe4f);
+            
+    
+            var poly_line_6fb9c948e7265c2d0152e1c0a2207f72 = L.polyline(
+                [[10.815159212435482, 106.72486639612006], [10.8305504, 106.7588818], [10.8566984, 106.7646115], [10.842358, 106.7686669], [10.839146, 106.7661457], [10.8343362, 106.7625876], [10.8342017, 106.7621256], [10.8342408, 106.7621236]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_b4be0ab5a9107ebc7f94cdded60fe71c);
+        
+    
+        var popup_6a7909048858b903786e00c68b33337c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83580838d893aea1bcb98df3f23ade80 = $(`<div id="html_83580838d893aea1bcb98df3f23ade80" style="width: 100.0%; height: 100.0%;">Tuyến đường tối ưu</div>`)[0];
+                popup_6a7909048858b903786e00c68b33337c.setContent(html_83580838d893aea1bcb98df3f23ade80);
+            
+        
+
+        poly_line_6fb9c948e7265c2d0152e1c0a2207f72.bindPopup(popup_6a7909048858b903786e00c68b33337c)
+        ;
+
+        
+    
+</script>
+</html>

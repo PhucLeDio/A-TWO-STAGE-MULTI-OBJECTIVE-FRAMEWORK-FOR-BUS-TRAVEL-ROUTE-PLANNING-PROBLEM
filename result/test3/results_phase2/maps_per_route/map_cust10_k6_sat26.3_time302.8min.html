@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f3b3a5ce5e526d4e63b78b90d0b85385 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; bottom: 10px; left: 10px; width: 300px; background: white;
+                border:2px solid gray; z-index:9999; font-size:14px; padding:10px; border-radius:10px;">
+        <b>Khách 10 | Tuyến k=6</b><br>
+        Điểm hài lòng: <b>26.3</b><br>
+        Thời gian: <b>302.8 phút</b><br>
+        Số điểm: <b>6</b><br>
+        Tổng đi bộ: <b>739m</b> (trung bình 123m/điểm)
+    </div>
+    
+    
+            <div class="folium-map" id="map_f3b3a5ce5e526d4e63b78b90d0b85385" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f3b3a5ce5e526d4e63b78b90d0b85385 = L.map(
+                "map_f3b3a5ce5e526d4e63b78b90d0b85385",
+                {
+                    center: [10.812049435113488, 106.6436843710297],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_c6d035defb0a7459a18e231aaa19af1f = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c6d035defb0a7459a18e231aaa19af1f.addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+            var marker_e5d20cf5d2a5c8df476c49477ef6775c = L.marker(
+                [10.812049435113488, 106.6436843710297],
+                {
+}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+            var icon_cbbba7e0fc6fcfe2b38ad4401bff05b0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "user",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d65a740e2dac9ff32015797bb760b06b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94915f7cd1424b41a05cd1a5d0b4c7cf = $(`<div id="html_94915f7cd1424b41a05cd1a5d0b4c7cf" style="width: 100.0%; height: 100.0%;"><b>Khách hàng 10</b><br>Bắt đầu hành trình</div>`)[0];
+                popup_d65a740e2dac9ff32015797bb760b06b.setContent(html_94915f7cd1424b41a05cd1a5d0b4c7cf);
+            
+        
+
+        marker_e5d20cf5d2a5c8df476c49477ef6775c.bindPopup(popup_d65a740e2dac9ff32015797bb760b06b)
+        ;
+
+        
+    
+    
+                marker_e5d20cf5d2a5c8df476c49477ef6775c.setIcon(icon_cbbba7e0fc6fcfe2b38ad4401bff05b0);
+            
+    
+            var circle_marker_3738c8f15677416ddbaf4a6291229854 = L.circleMarker(
+                [10.7952787, 106.6719754],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+        var popup_6da29537440e39309fe53ad88189e80a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3207d8318bf238092384302333e8a487 = $(`<div id="html_3207d8318bf238092384302333e8a487" style="width: 100.0%; height: 100.0%;"><b>1. 5H Garden</b><br>Rating: 4.3 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>University of Economics HCMC - Campus H<br>Đi bộ: <span style='color:red'><b>88m</b></span></div>`)[0];
+                popup_6da29537440e39309fe53ad88189e80a.setContent(html_3207d8318bf238092384302333e8a487);
+            
+        
+
+        circle_marker_3738c8f15677416ddbaf4a6291229854.bindPopup(popup_6da29537440e39309fe53ad88189e80a)
+        ;
+
+        
+    
+    
+            var marker_7353eba6b4b2d2b5ee68765cfce8f1d8 = L.marker(
+                [10.7960409, 106.6722079],
+                {
+}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+            var icon_b8ec9a3beabd277ee74e82deaa098d49 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_76f141ed40edbdcf37dcaf708e558f56 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bdf9a4da1567ad11010890e71c130a5d = $(`<div id="html_bdf9a4da1567ad11010890e71c130a5d" style="width: 100.0%; height: 100.0%;">Trạm 280<br>University of Economics HCMC - Campus H<br>→ 5H Garden</div>`)[0];
+                popup_76f141ed40edbdcf37dcaf708e558f56.setContent(html_bdf9a4da1567ad11010890e71c130a5d);
+            
+        
+
+        marker_7353eba6b4b2d2b5ee68765cfce8f1d8.bindPopup(popup_76f141ed40edbdcf37dcaf708e558f56)
+        ;
+
+        
+    
+    
+                marker_7353eba6b4b2d2b5ee68765cfce8f1d8.setIcon(icon_b8ec9a3beabd277ee74e82deaa098d49);
+            
+    
+            var circle_marker_aa1d3df8772ad621ba70d5347fe1f2ea = L.circleMarker(
+                [10.7981748, 106.6739986],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+        var popup_742cc63fbc0b57f753bfb5e64877c3be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3df65df0598357f4d4b4e6838aba434a = $(`<div id="html_3df65df0598357f4d4b4e6838aba434a" style="width: 100.0%; height: 100.0%;"><b>2. Bếp vườn nhà Garden Farm</b><br>Rating: 5.0 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Cổng Xe Lửa - 104 Nguyễn Văn Trỗi<br>Đi bộ: <span style='color:red'><b>151m</b></span></div>`)[0];
+                popup_742cc63fbc0b57f753bfb5e64877c3be.setContent(html_3df65df0598357f4d4b4e6838aba434a);
+            
+        
+
+        circle_marker_aa1d3df8772ad621ba70d5347fe1f2ea.bindPopup(popup_742cc63fbc0b57f753bfb5e64877c3be)
+        ;
+
+        
+    
+    
+            var marker_5a3eb94734b69703065bcdb26450ccdf = L.marker(
+                [10.7968685, 106.6735953],
+                {
+}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+            var icon_213e0eab88d27b4488fd674b97f7bf5b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8a538c726fe70b0e30c019358b8c7fcb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f17ac3715cf455a0f3e16735750d9f10 = $(`<div id="html_f17ac3715cf455a0f3e16735750d9f10" style="width: 100.0%; height: 100.0%;">Trạm 244<br>Cổng Xe Lửa - 104 Nguyễn Văn Trỗi<br>→ Bếp vườn nhà Garden Farm</div>`)[0];
+                popup_8a538c726fe70b0e30c019358b8c7fcb.setContent(html_f17ac3715cf455a0f3e16735750d9f10);
+            
+        
+
+        marker_5a3eb94734b69703065bcdb26450ccdf.bindPopup(popup_8a538c726fe70b0e30c019358b8c7fcb)
+        ;
+
+        
+    
+    
+                marker_5a3eb94734b69703065bcdb26450ccdf.setIcon(icon_213e0eab88d27b4488fd674b97f7bf5b);
+            
+    
+            var circle_marker_965e28c5c8b5146db03576644644e3e2 = L.circleMarker(
+                [10.7950007, 106.6744164],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+        var popup_2cd288cf3dd83f732e16435768bf6724 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d0dc5655a79520d5e4af6bb10c23ca43 = $(`<div id="html_d0dc5655a79520d5e4af6bb10c23ca43" style="width: 100.0%; height: 100.0%;"><b>3. Phu Nhuan District Children's House</b><br>Rating: 4.1 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Trung Tâm Văn Hóa Quận Phú Nhuận - 157 Nguyễn Văn Trỗi<br>Đi bộ: <span style='color:red'><b>155m</b></span></div>`)[0];
+                popup_2cd288cf3dd83f732e16435768bf6724.setContent(html_d0dc5655a79520d5e4af6bb10c23ca43);
+            
+        
+
+        circle_marker_965e28c5c8b5146db03576644644e3e2.bindPopup(popup_2cd288cf3dd83f732e16435768bf6724)
+        ;
+
+        
+    
+    
+            var marker_fb2986d6e633415c9815c579fd5d7de7 = L.marker(
+                [10.7952964, 106.6758093],
+                {
+}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+            var icon_686ccca5ab99be60ed79137d1b5a4ff3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a7cdf69c9b2451ea35cf31f5a1c409b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a26d51463757793b293a9efa1676892 = $(`<div id="html_4a26d51463757793b293a9efa1676892" style="width: 100.0%; height: 100.0%;">Trạm 273<br>Trung Tâm Văn Hóa Quận Phú Nhuận - 157 Nguyễn Văn Trỗi<br>→ Phu Nhuan District Children's House</div>`)[0];
+                popup_a7cdf69c9b2451ea35cf31f5a1c409b6.setContent(html_4a26d51463757793b293a9efa1676892);
+            
+        
+
+        marker_fb2986d6e633415c9815c579fd5d7de7.bindPopup(popup_a7cdf69c9b2451ea35cf31f5a1c409b6)
+        ;
+
+        
+    
+    
+                marker_fb2986d6e633415c9815c579fd5d7de7.setIcon(icon_686ccca5ab99be60ed79137d1b5a4ff3);
+            
+    
+            var circle_marker_9b42095ddf957410c00b26487f26fed4 = L.circleMarker(
+                [10.7956904, 106.676132],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+        var popup_85f0bfe0ae6efce9a846cd3e56de36c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_49fed0c64ea0ad95357c9255c360a75c = $(`<div id="html_49fed0c64ea0ad95357c9255c360a75c" style="width: 100.0%; height: 100.0%;"><b>4. Nhà Văn Hoá Phú Nhuận</b><br>Rating: 4.1 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Trung Tâm Văn Hóa Quận Phú Nhuận - 68 Nguyễn Văn Trỗi<br>Đi bộ: <span style='color:red'><b>30m</b></span></div>`)[0];
+                popup_85f0bfe0ae6efce9a846cd3e56de36c8.setContent(html_49fed0c64ea0ad95357c9255c360a75c);
+            
+        
+
+        circle_marker_9b42095ddf957410c00b26487f26fed4.bindPopup(popup_85f0bfe0ae6efce9a846cd3e56de36c8)
+        ;
+
+        
+    
+    
+            var marker_5b7cc12f02c7e81c94372e17efd9a50f = L.marker(
+                [10.795421, 106.676093],
+                {
+}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+            var icon_60535102881b0e8acdfc032109203c5a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_55e11209510e2bb27e0d0a71a1506331 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e0d9c0229956f77ec00ba627c06daa6 = $(`<div id="html_5e0d9c0229956f77ec00ba627c06daa6" style="width: 100.0%; height: 100.0%;">Trạm 270<br>Trung Tâm Văn Hóa Quận Phú Nhuận - 68 Nguyễn Văn Trỗi<br>→ Nhà Văn Hoá Phú Nhuận</div>`)[0];
+                popup_55e11209510e2bb27e0d0a71a1506331.setContent(html_5e0d9c0229956f77ec00ba627c06daa6);
+            
+        
+
+        marker_5b7cc12f02c7e81c94372e17efd9a50f.bindPopup(popup_55e11209510e2bb27e0d0a71a1506331)
+        ;
+
+        
+    
+    
+                marker_5b7cc12f02c7e81c94372e17efd9a50f.setIcon(icon_60535102881b0e8acdfc032109203c5a);
+            
+    
+            var circle_marker_1a81bdfc8e6a7d44baf9f3a8204fca8b = L.circleMarker(
+                [10.7929474, 106.6898001],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+        var popup_601579d91ae8a28b1f568e04fd76b876 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94719ad5756bbbca6a575c475d20f447 = $(`<div id="html_94719ad5756bbbca6a575c475d20f447" style="width: 100.0%; height: 100.0%;"><b>5. Craig Thomas Gallery</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Chợ Tân Định - 372-374 - Hai Bà Trưng<br>Đi bộ: <span style='color:red'><b>295m</b></span></div>`)[0];
+                popup_601579d91ae8a28b1f568e04fd76b876.setContent(html_94719ad5756bbbca6a575c475d20f447);
+            
+        
+
+        circle_marker_1a81bdfc8e6a7d44baf9f3a8204fca8b.bindPopup(popup_601579d91ae8a28b1f568e04fd76b876)
+        ;
+
+        
+    
+    
+            var marker_8b481704a286e76d6a7de5cf6bb1072a = L.marker(
+                [10.7905105, 106.6887297],
+                {
+}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+            var icon_07e99fed54f5c276b1b5c472f945cf62 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4ab7540cc4ec3d866a33205a5975ee67 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_88b6171a417a396dfb77e8b98002e306 = $(`<div id="html_88b6171a417a396dfb77e8b98002e306" style="width: 100.0%; height: 100.0%;">Trạm 539<br>Chợ Tân Định - 372-374 - Hai Bà Trưng<br>→ Craig Thomas Gallery</div>`)[0];
+                popup_4ab7540cc4ec3d866a33205a5975ee67.setContent(html_88b6171a417a396dfb77e8b98002e306);
+            
+        
+
+        marker_8b481704a286e76d6a7de5cf6bb1072a.bindPopup(popup_4ab7540cc4ec3d866a33205a5975ee67)
+        ;
+
+        
+    
+    
+                marker_8b481704a286e76d6a7de5cf6bb1072a.setIcon(icon_07e99fed54f5c276b1b5c472f945cf62);
+            
+    
+            var circle_marker_748bbfe82a4567546ca935b58e47fbb8 = L.circleMarker(
+                [10.79581, 106.677869],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+        var popup_ed8ce1655bdcde783360ea5a353eefef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0477b8e0afe74094255826096ebb12cd = $(`<div id="html_0477b8e0afe74094255826096ebb12cd" style="width: 100.0%; height: 100.0%;"><b>6. Thanh Minh Pagoda</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Công An Quận Phú Nhuận - 139 Trần Huy Liệu<br>Đi bộ: <span style='color:red'><b>20m</b></span></div>`)[0];
+                popup_ed8ce1655bdcde783360ea5a353eefef.setContent(html_0477b8e0afe74094255826096ebb12cd);
+            
+        
+
+        circle_marker_748bbfe82a4567546ca935b58e47fbb8.bindPopup(popup_ed8ce1655bdcde783360ea5a353eefef)
+        ;
+
+        
+    
+    
+            var marker_08ba76a0be24dafd0a1510e48e2682b5 = L.marker(
+                [10.7956717, 106.6777413],
+                {
+}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+            var icon_ef61fa18ff295a35aeaddbdf2a51e4e9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b311840051e26302b3a50723713565e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23766398f352d50096a9ddc69b52b91c = $(`<div id="html_23766398f352d50096a9ddc69b52b91c" style="width: 100.0%; height: 100.0%;">Trạm 274<br>Công An Quận Phú Nhuận - 139 Trần Huy Liệu<br>→ Thanh Minh Pagoda</div>`)[0];
+                popup_b311840051e26302b3a50723713565e0.setContent(html_23766398f352d50096a9ddc69b52b91c);
+            
+        
+
+        marker_08ba76a0be24dafd0a1510e48e2682b5.bindPopup(popup_b311840051e26302b3a50723713565e0)
+        ;
+
+        
+    
+    
+                marker_08ba76a0be24dafd0a1510e48e2682b5.setIcon(icon_ef61fa18ff295a35aeaddbdf2a51e4e9);
+            
+    
+            var poly_line_5e9c7d591823f1b07a2a53da62cb48a4 = L.polyline(
+                [[10.812049435113488, 106.6436843710297], [10.7952787, 106.6719754], [10.7981748, 106.6739986], [10.7950007, 106.6744164], [10.7956904, 106.676132], [10.7929474, 106.6898001], [10.79581, 106.677869]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_f3b3a5ce5e526d4e63b78b90d0b85385);
+        
+    
+        var popup_1821e5abcf568d2818d7d54a9ac78ef7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ae43194a330c3e83405bcb04b562609 = $(`<div id="html_8ae43194a330c3e83405bcb04b562609" style="width: 100.0%; height: 100.0%;">Tuyến đường tối ưu</div>`)[0];
+                popup_1821e5abcf568d2818d7d54a9ac78ef7.setContent(html_8ae43194a330c3e83405bcb04b562609);
+            
+        
+
+        poly_line_5e9c7d591823f1b07a2a53da62cb48a4.bindPopup(popup_1821e5abcf568d2818d7d54a9ac78ef7)
+        ;
+
+        
+    
+</script>
+</html>

@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a64d7ce79f14d3f34c21da5eec036006 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; bottom: 10px; left: 10px; width: 300px; background: white;
+                border:2px solid gray; z-index:9999; font-size:14px; padding:10px; border-radius:10px;">
+        <b>Khách 1 | Tuyến k=8</b><br>
+        Điểm hài lòng: <b>35.5</b><br>
+        Thời gian: <b>427.5 phút</b><br>
+        Số điểm: <b>8</b><br>
+        Tổng đi bộ: <b>927m</b> (trung bình 115m/điểm)
+    </div>
+    
+    
+            <div class="folium-map" id="map_a64d7ce79f14d3f34c21da5eec036006" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a64d7ce79f14d3f34c21da5eec036006 = L.map(
+                "map_a64d7ce79f14d3f34c21da5eec036006",
+                {
+                    center: [10.768690215450157, 106.60308767414436],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_5fe6dd81caddcbba51552f8a478b9baf = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_5fe6dd81caddcbba51552f8a478b9baf.addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+            var marker_496cfb9d8b10b44c434fcde81f33704c = L.marker(
+                [10.768690215450157, 106.60308767414436],
+                {
+}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+            var icon_94ed94cd538e23a9ceed4c48242b88fd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "user",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f7d0cafe10ab0d631743913181613c94 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6dac706f080055b7f8e83e2bed7236f = $(`<div id="html_b6dac706f080055b7f8e83e2bed7236f" style="width: 100.0%; height: 100.0%;"><b>Khách hàng 1</b><br>Bắt đầu hành trình</div>`)[0];
+                popup_f7d0cafe10ab0d631743913181613c94.setContent(html_b6dac706f080055b7f8e83e2bed7236f);
+            
+        
+
+        marker_496cfb9d8b10b44c434fcde81f33704c.bindPopup(popup_f7d0cafe10ab0d631743913181613c94)
+        ;
+
+        
+    
+    
+                marker_496cfb9d8b10b44c434fcde81f33704c.setIcon(icon_94ed94cd538e23a9ceed4c48242b88fd);
+            
+    
+            var circle_marker_58c2b794426ab63de99ec3d8ce3c2c16 = L.circleMarker(
+                [10.7964431, 106.6735687],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+        var popup_08e421828440c33b122044efe0825760 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1991e45bd84db55c8e52de017251514a = $(`<div id="html_1991e45bd84db55c8e52de017251514a" style="width: 100.0%; height: 100.0%;"><b>1. Eastin Grand Hotel Saigon</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Hồ Chí Minh KháchSạn Eastin Grand Saigon<br>Đi bộ: <span style='color:red'><b>17m</b></span></div>`)[0];
+                popup_08e421828440c33b122044efe0825760.setContent(html_1991e45bd84db55c8e52de017251514a);
+            
+        
+
+        circle_marker_58c2b794426ab63de99ec3d8ce3c2c16.bindPopup(popup_08e421828440c33b122044efe0825760)
+        ;
+
+        
+    
+    
+            var marker_2ec0fc2d072a63622b186b32f3265308 = L.marker(
+                [10.796596, 106.673609],
+                {
+}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+            var icon_f53d56259c51b612b1ff9341c023c0ba = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8a9323e73bd80d6f04ff57966cf66d0e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc6fe26de19b33049b0d546968c4c7ac = $(`<div id="html_bc6fe26de19b33049b0d546968c4c7ac" style="width: 100.0%; height: 100.0%;">Trạm 186<br>Hồ Chí Minh KháchSạn Eastin Grand Saigon<br>→ Eastin Grand Hotel Saigon</div>`)[0];
+                popup_8a9323e73bd80d6f04ff57966cf66d0e.setContent(html_bc6fe26de19b33049b0d546968c4c7ac);
+            
+        
+
+        marker_2ec0fc2d072a63622b186b32f3265308.bindPopup(popup_8a9323e73bd80d6f04ff57966cf66d0e)
+        ;
+
+        
+    
+    
+                marker_2ec0fc2d072a63622b186b32f3265308.setIcon(icon_f53d56259c51b612b1ff9341c023c0ba);
+            
+    
+            var circle_marker_1928f2300b6413a3b27fe5fad4d3fae5 = L.circleMarker(
+                [10.7955422, 106.6696876],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+        var popup_e5b2e3e1f0f4927161c9fefe02a0a779 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d0310fb528e3395c1e1239d397a31fc7 = $(`<div id="html_d0310fb528e3395c1e1239d397a31fc7" style="width: 100.0%; height: 100.0%;"><b>2. Hành Trình Việt Tour Dã Ngoại và Photo Tour Vietnam</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Bệnh Viện Chấn Thương Chỉnh Hình Sài Gòn - 279 Lê Văn Sỹ<br>Đi bộ: <span style='color:red'><b>235m</b></span></div>`)[0];
+                popup_e5b2e3e1f0f4927161c9fefe02a0a779.setContent(html_d0310fb528e3395c1e1239d397a31fc7);
+            
+        
+
+        circle_marker_1928f2300b6413a3b27fe5fad4d3fae5.bindPopup(popup_e5b2e3e1f0f4927161c9fefe02a0a779)
+        ;
+
+        
+    
+    
+            var marker_4e3db8608abe3cc854a4f06b322ce8e5 = L.marker(
+                [10.794565, 106.6677725],
+                {
+}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+            var icon_8a17b3bd035550469ac5cfd845da8886 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7da1097efdb252dc9519f59188c7b926 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_241c843580c36dc18e75b9d8678729e7 = $(`<div id="html_241c843580c36dc18e75b9d8678729e7" style="width: 100.0%; height: 100.0%;">Trạm 236<br>Bệnh Viện Chấn Thương Chỉnh Hình Sài Gòn - 279 Lê Văn Sỹ<br>→ Hành Trình Việt Tour Dã Ngoại và Photo Tour Vietnam</div>`)[0];
+                popup_7da1097efdb252dc9519f59188c7b926.setContent(html_241c843580c36dc18e75b9d8678729e7);
+            
+        
+
+        marker_4e3db8608abe3cc854a4f06b322ce8e5.bindPopup(popup_7da1097efdb252dc9519f59188c7b926)
+        ;
+
+        
+    
+    
+                marker_4e3db8608abe3cc854a4f06b322ce8e5.setIcon(icon_8a17b3bd035550469ac5cfd845da8886);
+            
+    
+            var circle_marker_3f214efdcd4197c2fc7e24557e3ce3f7 = L.circleMarker(
+                [10.7881139, 106.6784034],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+        var popup_543d73ee84ff589ef751e21114cd2192 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a75911040ccc48da9fdc225927fe4d91 = $(`<div id="html_a75911040ccc48da9fdc225927fe4d91" style="width: 100.0%; height: 100.0%;"><b>3. Truong Minh Giang Evangelical Church</b><br>Rating: 4.6 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Tran Quang Dieu Primary School<br>Đi bộ: <span style='color:red'><b>74m</b></span></div>`)[0];
+                popup_543d73ee84ff589ef751e21114cd2192.setContent(html_a75911040ccc48da9fdc225927fe4d91);
+            
+        
+
+        circle_marker_3f214efdcd4197c2fc7e24557e3ce3f7.bindPopup(popup_543d73ee84ff589ef751e21114cd2192)
+        ;
+
+        
+    
+    
+            var marker_e7785514c8b6a0ed7391e629c70071d7 = L.marker(
+                [10.7879633, 106.6777379],
+                {
+}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+            var icon_5776933101fa6bbae1a3f96c07f1936f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b745c268a75fd6069cabfe3a689273ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b7f9b4bd71b3e1b1d0b8558993f7536 = $(`<div id="html_0b7f9b4bd71b3e1b1d0b8558993f7536" style="width: 100.0%; height: 100.0%;">Trạm 376<br>Tran Quang Dieu Primary School<br>→ Truong Minh Giang Evangelical Church</div>`)[0];
+                popup_b745c268a75fd6069cabfe3a689273ba.setContent(html_0b7f9b4bd71b3e1b1d0b8558993f7536);
+            
+        
+
+        marker_e7785514c8b6a0ed7391e629c70071d7.bindPopup(popup_b745c268a75fd6069cabfe3a689273ba)
+        ;
+
+        
+    
+    
+                marker_e7785514c8b6a0ed7391e629c70071d7.setIcon(icon_5776933101fa6bbae1a3f96c07f1936f);
+            
+    
+            var circle_marker_c90e8b5c7ec6e2362ad935510abebecf = L.circleMarker(
+                [10.7934876, 106.687216],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+        var popup_84c19fb500426c9142d2cfae531d1691 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd98aef8111e4e077e50613c3648a21d = $(`<div id="html_bd98aef8111e4e077e50613c3648a21d" style="width: 100.0%; height: 100.0%;"><b>4. Leicester Decor - Vintage Watch</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Trần Quang Khải - 423 A Hai Bà Trưng - Phường 08<br>Đi bộ: <span style='color:red'><b>312m</b></span></div>`)[0];
+                popup_84c19fb500426c9142d2cfae531d1691.setContent(html_bd98aef8111e4e077e50613c3648a21d);
+            
+        
+
+        circle_marker_c90e8b5c7ec6e2362ad935510abebecf.bindPopup(popup_84c19fb500426c9142d2cfae531d1691)
+        ;
+
+        
+    
+    
+            var marker_28e93e78526c5d6d10d712863b9db835 = L.marker(
+                [10.7908266, 106.6881378],
+                {
+}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+            var icon_9c302ee86aac8d3a7b03611b8caefeab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ca4fa154e516bc1ab4b3877dd2171ad2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28d759384f5adceebeaa059d2f4ebadd = $(`<div id="html_28d759384f5adceebeaa059d2f4ebadd" style="width: 100.0%; height: 100.0%;">Trạm 858<br>Trần Quang Khải - 423 A Hai Bà Trưng - Phường 08<br>→ Leicester Decor - Vintage Watch</div>`)[0];
+                popup_ca4fa154e516bc1ab4b3877dd2171ad2.setContent(html_28d759384f5adceebeaa059d2f4ebadd);
+            
+        
+
+        marker_28e93e78526c5d6d10d712863b9db835.bindPopup(popup_ca4fa154e516bc1ab4b3877dd2171ad2)
+        ;
+
+        
+    
+    
+                marker_28e93e78526c5d6d10d712863b9db835.setIcon(icon_9c302ee86aac8d3a7b03611b8caefeab);
+            
+    
+            var circle_marker_b3b38d5120625cb535382798ee132de4 = L.circleMarker(
+                [10.7753042, 106.7064721],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+        var popup_c56ddcefd096889610ef04f2e71572fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8897a2433b8bee556038b362090bb523 = $(`<div id="html_8897a2433b8bee556038b362090bb523" style="width: 100.0%; height: 100.0%;"><b>5. Tran Hung Dao Statue</b><br>Rating: 4.5 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Riverside Park<br>Đi bộ: <span style='color:red'><b>37m</b></span></div>`)[0];
+                popup_c56ddcefd096889610ef04f2e71572fa.setContent(html_8897a2433b8bee556038b362090bb523);
+            
+        
+
+        circle_marker_b3b38d5120625cb535382798ee132de4.bindPopup(popup_c56ddcefd096889610ef04f2e71572fa)
+        ;
+
+        
+    
+    
+            var marker_ad3a993019575930044a65f2985cd779 = L.marker(
+                [10.7749722, 106.7064267],
+                {
+}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+            var icon_53726809b07cb8bed882f5e7382a0d6c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_23c72c971f44ece3be486ca2cc573374 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a759ee78f46d555fbadc9d9b558d3683 = $(`<div id="html_a759ee78f46d555fbadc9d9b558d3683" style="width: 100.0%; height: 100.0%;">Trạm 545<br>Riverside Park<br>→ Tran Hung Dao Statue</div>`)[0];
+                popup_23c72c971f44ece3be486ca2cc573374.setContent(html_a759ee78f46d555fbadc9d9b558d3683);
+            
+        
+
+        marker_ad3a993019575930044a65f2985cd779.bindPopup(popup_23c72c971f44ece3be486ca2cc573374)
+        ;
+
+        
+    
+    
+                marker_ad3a993019575930044a65f2985cd779.setIcon(icon_53726809b07cb8bed882f5e7382a0d6c);
+            
+    
+            var circle_marker_bc26c8981acb27969ec295fe83bdae8d = L.circleMarker(
+                [10.7752474, 106.7061754],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+        var popup_c245b93df76774637992d691ee439833 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a050f0a2cc5e40da8f00f0cf84fa23aa = $(`<div id="html_a050f0a2cc5e40da8f00f0cf84fa23aa" style="width: 100.0%; height: 100.0%;"><b>6. Công viên Mê Linh</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Riverside Park<br>Đi bộ: <span style='color:red'><b>41m</b></span></div>`)[0];
+                popup_c245b93df76774637992d691ee439833.setContent(html_a050f0a2cc5e40da8f00f0cf84fa23aa);
+            
+        
+
+        circle_marker_bc26c8981acb27969ec295fe83bdae8d.bindPopup(popup_c245b93df76774637992d691ee439833)
+        ;
+
+        
+    
+    
+            var marker_ee918d4381b33525f387c2973d69d232 = L.marker(
+                [10.7749722, 106.7064267],
+                {
+}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+            var icon_c49ce7ccd05c48bbf97ea58cb2d19bbb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4aaa08a13083eedec47f9694790a051a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_44dac59fd07bed15824282da448d51b6 = $(`<div id="html_44dac59fd07bed15824282da448d51b6" style="width: 100.0%; height: 100.0%;">Trạm 545<br>Riverside Park<br>→ Công viên Mê Linh</div>`)[0];
+                popup_4aaa08a13083eedec47f9694790a051a.setContent(html_44dac59fd07bed15824282da448d51b6);
+            
+        
+
+        marker_ee918d4381b33525f387c2973d69d232.bindPopup(popup_4aaa08a13083eedec47f9694790a051a)
+        ;
+
+        
+    
+    
+                marker_ee918d4381b33525f387c2973d69d232.setIcon(icon_c49ce7ccd05c48bbf97ea58cb2d19bbb);
+            
+    
+            var circle_marker_34ab1e1f6d28ed62ca3163e72203ef57 = L.circleMarker(
+                [10.7715673, 106.7042465],
+                {"bubblingMouseEvents": true, "color": "#e377c2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e377c2", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+        var popup_1bdfb27e8af230921fe4d055b5dc5806 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dba4ee02123eb764aa67d5e6eff9ea33 = $(`<div id="html_dba4ee02123eb764aa67d5e6eff9ea33" style="width: 100.0%; height: 100.0%;"><b>7. Saigon Skydeck</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Trạm Trung Chuyển Trên Đường Hàm Nghi - Hàm Nghi 2 - Hàm Nghi - Phường Bến Thành<br>Đi bộ: <span style='color:red'><b>139m</b></span></div>`)[0];
+                popup_1bdfb27e8af230921fe4d055b5dc5806.setContent(html_dba4ee02123eb764aa67d5e6eff9ea33);
+            
+        
+
+        circle_marker_34ab1e1f6d28ed62ca3163e72203ef57.bindPopup(popup_1bdfb27e8af230921fe4d055b5dc5806)
+        ;
+
+        
+    
+    
+            var marker_63532464931efec7374eb76e4cc14884 = L.marker(
+                [10.7710122, 106.7031053],
+                {
+}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+            var icon_1b3bd3bcd7c070c28e489578f262d69a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0532ed02b9eb6e37f700ccbcfde07bbc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e448976efffb651b4e9e88f4c10c7a2c = $(`<div id="html_e448976efffb651b4e9e88f4c10c7a2c" style="width: 100.0%; height: 100.0%;">Trạm 707<br>Trạm Trung Chuyển Trên Đường Hàm Nghi - Hàm Nghi 2 - Hàm Nghi - Phường Bến Thành<br>→ Saigon Skydeck</div>`)[0];
+                popup_0532ed02b9eb6e37f700ccbcfde07bbc.setContent(html_e448976efffb651b4e9e88f4c10c7a2c);
+            
+        
+
+        marker_63532464931efec7374eb76e4cc14884.bindPopup(popup_0532ed02b9eb6e37f700ccbcfde07bbc)
+        ;
+
+        
+    
+    
+                marker_63532464931efec7374eb76e4cc14884.setIcon(icon_1b3bd3bcd7c070c28e489578f262d69a);
+            
+    
+            var circle_marker_5a5f068fa377bfa286ca64bfcca807af = L.circleMarker(
+                [10.7705648, 106.6943777],
+                {"bubblingMouseEvents": true, "color": "#7f7f7f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f7f", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+        var popup_d94383a671301767cc624b5ebcc27fd4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b121e18a0486fa52188449a8a96742cb = $(`<div id="html_b121e18a0486fa52188449a8a96742cb" style="width: 100.0%; height: 100.0%;"><b>8. Chill Skybar & Dining</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Hồ Chí Minh KháchSạn New World Saigon<br>Đi bộ: <span style='color:red'><b>72m</b></span></div>`)[0];
+                popup_d94383a671301767cc624b5ebcc27fd4.setContent(html_b121e18a0486fa52188449a8a96742cb);
+            
+        
+
+        circle_marker_5a5f068fa377bfa286ca64bfcca807af.bindPopup(popup_d94383a671301767cc624b5ebcc27fd4)
+        ;
+
+        
+    
+    
+            var marker_6e94291e5aebd28c9f4ad0a9a2915020 = L.marker(
+                [10.7710939, 106.694768],
+                {
+}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+            var icon_f98555f7d8a7316d4dbbd51b47641584 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_56bcf1e42d56687696df990e77a0303e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6144ec15f7db027498275a0a3aeea9bd = $(`<div id="html_6144ec15f7db027498275a0a3aeea9bd" style="width: 100.0%; height: 100.0%;">Trạm 63<br>Hồ Chí Minh KháchSạn New World Saigon<br>→ Chill Skybar & Dining</div>`)[0];
+                popup_56bcf1e42d56687696df990e77a0303e.setContent(html_6144ec15f7db027498275a0a3aeea9bd);
+            
+        
+
+        marker_6e94291e5aebd28c9f4ad0a9a2915020.bindPopup(popup_56bcf1e42d56687696df990e77a0303e)
+        ;
+
+        
+    
+    
+                marker_6e94291e5aebd28c9f4ad0a9a2915020.setIcon(icon_f98555f7d8a7316d4dbbd51b47641584);
+            
+    
+            var poly_line_3f97f144eaa9273c4b800af9f749385f = L.polyline(
+                [[10.768690215450157, 106.60308767414436], [10.7964431, 106.6735687], [10.7955422, 106.6696876], [10.7881139, 106.6784034], [10.7934876, 106.687216], [10.7753042, 106.7064721], [10.7752474, 106.7061754], [10.7715673, 106.7042465], [10.7705648, 106.6943777]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_a64d7ce79f14d3f34c21da5eec036006);
+        
+    
+        var popup_be16502304abe040971d75a4119b1f88 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5abffc2af299c4324b34ebbcd9d5740f = $(`<div id="html_5abffc2af299c4324b34ebbcd9d5740f" style="width: 100.0%; height: 100.0%;">Tuyến đường tối ưu</div>`)[0];
+                popup_be16502304abe040971d75a4119b1f88.setContent(html_5abffc2af299c4324b34ebbcd9d5740f);
+            
+        
+
+        poly_line_3f97f144eaa9273c4b800af9f749385f.bindPopup(popup_be16502304abe040971d75a4119b1f88)
+        ;
+
+        
+    
+</script>
+</html>

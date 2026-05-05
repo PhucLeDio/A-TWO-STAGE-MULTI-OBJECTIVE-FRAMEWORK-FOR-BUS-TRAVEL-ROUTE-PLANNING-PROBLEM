@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_fbc474386156bc6080712d40f7f56497 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    <div style="position: fixed; bottom: 10px; left: 10px; background: white; border:2px solid gray; z-index:9999; padding:10px; border-radius:10px;">
+        <b>Khách 5 | Điểm K=7</b><br>Sat: 32.8 | Tgian ước tính: 408.0p<br>Tổng đi bộ ra trạm: 3482m
+    </div>
+    
+            <div class="folium-map" id="map_fbc474386156bc6080712d40f7f56497" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_fbc474386156bc6080712d40f7f56497 = L.map(
+                "map_fbc474386156bc6080712d40f7f56497",
+                {
+                    center: [10.740282423257517, 106.62727374508106],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_678cafbf9deb6c2df12593be38a16420 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_678cafbf9deb6c2df12593be38a16420.addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var marker_8ac43609f327e04a94bf99e7f97fc492 = L.marker(
+                [10.740282423257517, 106.62727374508106],
+                {
+}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var icon_241a247d46a62c33ae7537b7b084ff1a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "user",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a24cd6e8e899f987239ac31eb4b4163 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41f06af49bd7a35e971b75272665def2 = $(`<div id="html_41f06af49bd7a35e971b75272665def2" style="width: 100.0%; height: 100.0%;">Khách 5 (Xuất phát)</div>`)[0];
+                popup_4a24cd6e8e899f987239ac31eb4b4163.setContent(html_41f06af49bd7a35e971b75272665def2);
+            
+        
+
+        marker_8ac43609f327e04a94bf99e7f97fc492.bindPopup(popup_4a24cd6e8e899f987239ac31eb4b4163)
+        ;
+
+        
+    
+    
+                marker_8ac43609f327e04a94bf99e7f97fc492.setIcon(icon_241a247d46a62c33ae7537b7b084ff1a);
+            
+    
+            var poly_line_cb7555ac67651397bc4e0ce7820c101a = L.polyline(
+                [[10.740282423257517, 106.62727374508106], [10.745362, 106.624466]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var marker_90893e23eb702ce399ae8b19db3f9308 = L.marker(
+                [10.745362, 106.624466],
+                {
+}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var icon_56a799fdf24a02c8b59f922130c23b1c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_96cc09ad26c23ba65a3e8861c2eb8f69 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_48ef122f81c85a30f6a577e809c613f4 = $(`<div id="html_48ef122f81c85a30f6a577e809c613f4" style="width: 100.0%; height: 100.0%;"><div style='width: 200px'><b>🚌 Lên trạm: Mũi Tàu Phú Lâm</b><br>Bắt tuyến: 10<br>Đi đến: Trường Trần Khai Nguyên<br>Đi bộ ra trạm: 642m</div></div>`)[0];
+                popup_96cc09ad26c23ba65a3e8861c2eb8f69.setContent(html_48ef122f81c85a30f6a577e809c613f4);
+            
+        
+
+        marker_90893e23eb702ce399ae8b19db3f9308.bindPopup(popup_96cc09ad26c23ba65a3e8861c2eb8f69)
+        ;
+
+        
+    
+    
+                marker_90893e23eb702ce399ae8b19db3f9308.setIcon(icon_56a799fdf24a02c8b59f922130c23b1c);
+            
+    
+            var poly_line_a2d85387ad3a83ef2e8320433c3a8e8e = L.polyline(
+                [[10.74536228, 106.62446594], [10.74542999, 106.62444305], [10.74588394, 106.62627411], [10.74634743, 106.62808228], [10.74631119, 106.6280899], [10.74631119, 106.6280899], [10.74635315, 106.62807465], [10.74665833, 106.62944031], [10.74699593, 106.63080597], [10.7473278, 106.63215637], [10.74765968, 106.63349915], [10.74762344, 106.63352966], [10.74762344, 106.63352966], [10.7476759, 106.63349915], [10.74800205, 106.63482666], [10.74830246, 106.63616943], [10.74825954, 106.63619232], [10.74825954, 106.63619232], [10.74831867, 106.63618469], [10.74855042, 106.63719177], [10.74878216, 106.63819122], [10.74875641, 106.63820648], [10.74875641, 106.63820648], [10.74880314, 106.63820648], [10.74903488, 106.63909149], [10.74927044, 106.6399765], [10.74965, 106.64154053], [10.74973011, 106.64199066], [10.7497797, 106.64234161], [10.74977016, 106.6428299], [10.74971008, 106.6428299], [10.74971008, 106.6428299], [10.74971008, 106.6428299], [10.74977016, 106.6428299], [10.74973106, 106.64386749], [10.74967003, 106.64488983], [10.74960995, 106.64626312], [10.74956036, 106.64746857], [10.74957848, 106.64771271], [10.74960995, 106.64808655], [10.74955177, 106.64810181], [10.74955177, 106.64810181], [10.74955177, 106.64810181], [10.74960995, 106.64808655], [10.74962997, 106.64871979], [10.74973011, 106.6496582], [10.74992561, 106.65068817], [10.75012016, 106.65168762], [10.75030994, 106.65252686], [10.75023174, 106.65255737], [10.75023174, 106.65255737], [10.75029469, 106.65254974], [10.75039005, 106.65302277], [10.75032616, 106.65303802], [10.75032616, 106.65303802], [10.75037384, 106.6530304], [10.75057983, 106.65403748], [10.7507267, 106.65460968], [10.75081158, 106.65477753], [10.75077438, 106.65507507], [10.75073242, 106.65507507], [10.75073242, 106.65507507], [10.75079536, 106.65507507], [10.75077438, 106.6558075], [10.7507906, 106.6565094], [10.75069523, 106.65744019], [10.75067711, 106.65822601], [10.75065899, 106.65900421], [10.75060081, 106.65921783], [10.75076389, 106.65931702], [10.75092697, 106.65920258], [10.75135994, 106.65913391], [10.75136757, 106.65920258], [10.75136757, 106.65920258], [10.75135422, 106.65911865], [10.7519598, 106.65899658], [10.75256634, 106.65887451], [10.75256634, 106.65893555], [10.75256634, 106.65893555], [10.75256634, 106.65893555], [10.75256634, 106.65893555], [10.75257206, 106.65886688], [10.75349236, 106.658638], [10.75444984, 106.65840149], [10.75459957, 106.65921783], [10.75455284, 106.65923309], [10.75455284, 106.65923309], [10.75455284, 106.65923309], [10.75455284, 106.65923309], [10.75460052, 106.65921783], [10.75479317, 106.66020966], [10.75498581, 106.66119385], [10.75517273, 106.6621933], [10.75535965, 106.66319275], [10.75535965, 106.66319275], [10.7555151, 106.66394043], [10.75567055, 106.66468048], [10.75567055, 106.66468048], [10.75567055, 106.66468048], [10.75592899, 106.66591644], [10.75618744, 106.6671524], [10.75645542, 106.66834259], [10.75666618, 106.66964722], [10.75713539, 106.66955566], [10.75715065, 106.6696167], [10.75715065, 106.6696167], [10.75715065, 106.6696167], [10.75715065, 106.6696167], [10.75714588, 106.66954803], [10.75763607, 106.66943359], [10.75868988, 106.66920471], [10.75870609, 106.66928101], [10.75870609, 106.66928101]],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var poly_line_a27aadbac3c32bb85b1ae10d9c8276bf = L.polyline(
+                [[10.758706, 106.66928], [10.7588729, 106.6670569]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var circle_marker_499f27248e19f6380b2e4ebdacf07486 = L.circleMarker(
+                [10.7588729, 106.6670569],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+        var popup_2adee9ce308978ef5c1389bc9ca0d637 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec3ff7220ff1525c2ca0758dd10b627a = $(`<div id="html_ec3ff7220ff1525c2ca0758dd10b627a" style="width: 100.0%; height: 100.0%;"><b>1. Giac Thanh Buddhist Temple</b><br>Rating: 4.3★</div>`)[0];
+                popup_2adee9ce308978ef5c1389bc9ca0d637.setContent(html_ec3ff7220ff1525c2ca0758dd10b627a);
+            
+        
+
+        circle_marker_499f27248e19f6380b2e4ebdacf07486.bindPopup(popup_2adee9ce308978ef5c1389bc9ca0d637)
+        ;
+
+        
+    
+    
+            var poly_line_aa561ff5d06960e6bdb04492e1c30492 = L.polyline(
+                [[10.7588729, 106.6670569], [10.758706, 106.66928]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var marker_904f993c1b6196c23288eb221b6c5dc1 = L.marker(
+                [10.758706, 106.66928],
+                {
+}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var icon_0fc23c00c05b5b691863f8af3f49ddd3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4dd245e937b015167fa9c9cf9e18e1f8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d6fd38e9985b8d2b7dc0e473c2933efa = $(`<div id="html_d6fd38e9985b8d2b7dc0e473c2933efa" style="width: 100.0%; height: 100.0%;"><div style='width: 200px'><b>🚌 Lên trạm: Trường Trần Khai Nguyên</b><br>Bắt tuyến: 10<br>Đi đến: Đinh Tiên Hoàng<br>Đi bộ ra trạm: 243m</div></div>`)[0];
+                popup_4dd245e937b015167fa9c9cf9e18e1f8.setContent(html_d6fd38e9985b8d2b7dc0e473c2933efa);
+            
+        
+
+        marker_904f993c1b6196c23288eb221b6c5dc1.bindPopup(popup_4dd245e937b015167fa9c9cf9e18e1f8)
+        ;
+
+        
+    
+    
+                marker_904f993c1b6196c23288eb221b6c5dc1.setIcon(icon_0fc23c00c05b5b691863f8af3f49ddd3);
+            
+    
+            var poly_line_0a79234c159d8ce8e25c3080e5788f13 = L.polyline(
+                [[10.75870609, 106.66928101], [10.75870609, 106.66928101], [10.75868511, 106.66920471], [10.75968075, 106.66896057], [10.75978661, 106.66909027], [10.75989723, 106.66910553], [10.75999165, 106.66905212], [10.7600708, 106.66887665], [10.76072884, 106.66872406], [10.76138592, 106.66856384], [10.76138592, 106.66856384], [10.76138592, 106.66856384], [10.76138592, 106.66856384], [10.76222992, 106.66838837], [10.76307297, 106.66821289], [10.76307297, 106.66821289], [10.76307297, 106.66821289], [10.76307297, 106.66821289], [10.7642355, 106.66796112], [10.76539707, 106.66770172], [10.76539707, 106.66770172], [10.76539707, 106.66770172], [10.76539707, 106.66770172], [10.76622486, 106.66750336], [10.7670517, 106.66731262], [10.7670517, 106.66731262], [10.7670517, 106.66731262], [10.76765442, 106.66719055], [10.76783657, 106.66753387], [10.76801872, 106.66788483], [10.76792336, 106.66827393], [10.76790237, 106.66880035], [10.76788139, 106.66931915], [10.76786041, 106.66984558], [10.76783943, 106.67037201], [10.76776505, 106.67037964], [10.76776505, 106.67037964], [10.76781845, 106.67037964], [10.76774693, 106.67185974], [10.7676754, 106.67333221], [10.76762295, 106.6733551], [10.76762295, 106.6733551], [10.76769638, 106.67333984], [10.76763916, 106.67406464], [10.76747513, 106.67425537], [10.76744938, 106.67450714], [10.76762867, 106.67463684], [10.76787567, 106.67453766], [10.76874065, 106.67516327], [10.76870346, 106.6752243], [10.76870346, 106.6752243], [10.76870346, 106.6752243], [10.76873493, 106.67515564], [10.76959038, 106.67579651], [10.77008057, 106.67625427], [10.7705698, 106.67671967], [10.77122211, 106.67730713], [10.77116394, 106.67738342], [10.77116394, 106.67738342], [10.77116394, 106.67738342], [10.77116394, 106.67738342], [10.77132034, 106.6774292], [10.77173996, 106.67791748], [10.77215958, 106.67839813], [10.77274036, 106.67906952], [10.7733202, 106.67974091], [10.77324772, 106.67980957], [10.77324772, 106.67980957], [10.77324772, 106.67980957], [10.7733202, 106.67974091], [10.77366734, 106.68015289], [10.77401543, 106.68056488], [10.77436256, 106.68097687], [10.7747097, 106.68138885], [10.77464104, 106.68144989], [10.77464104, 106.68144989], [10.77464104, 106.68144989], [10.77472687, 106.6813736], [10.77527332, 106.68203735], [10.77581978, 106.68270111], [10.77642727, 106.68339539], [10.77703476, 106.68408203], [10.77700901, 106.68414307], [10.77700901, 106.68414307], [10.77700901, 106.68414307], [10.77700901, 106.68414307], [10.77700901, 106.68414307], [10.77706146, 106.68410492], [10.77768612, 106.68476868], [10.77831078, 106.68543243], [10.77825546, 106.68547058], [10.77825546, 106.68547058], [10.77825546, 106.68547058], [10.77825546, 106.68547058], [10.77825546, 106.68547058], [10.77825546, 106.68547058], [10.77832127, 106.68545532], [10.7788229, 106.68598938], [10.77932549, 106.68651581], [10.77982712, 106.68704987], [10.78032875, 106.68757629], [10.78028584, 106.68762207], [10.78028584, 106.68762207], [10.78028584, 106.68762207], [10.78028584, 106.68762207], [10.78028584, 106.68762207], [10.78028584, 106.68762207], [10.78035545, 106.68759918], [10.78100204, 106.68827057], [10.78164959, 106.68894196], [10.78229618, 106.68961334], [10.78294277, 106.69028473], [10.7828722, 106.69036865], [10.7828722, 106.69036865], [10.7828722, 106.69036865], [10.7828722, 106.69036865], [10.7828722, 106.69036865], [10.7828722, 106.69036865], [10.78297424, 106.69029236], [10.78347778, 106.6907959], [10.78398132, 106.69129944], [10.78448391, 106.69180298], [10.78498745, 106.69230652], [10.78496456, 106.69237518], [10.78496456, 106.69237518], [10.78496456, 106.69237518], [10.78496456, 106.69237518], [10.78496456, 106.69237518], [10.78496456, 106.69237518], [10.7850399, 106.69234467], [10.78553009, 106.69281006], [10.78602028, 106.69327545], [10.78650951, 106.69373322], [10.7869997, 106.69419861], [10.7869339, 106.69431305], [10.7869339, 106.69431305], [10.7869339, 106.69431305], [10.7869339, 106.69431305], [10.7869339, 106.69431305], [10.7869339, 106.69431305], [10.7869339, 106.69431305], [10.78701019, 106.69423676], [10.78766155, 106.69487], [10.78831196, 106.69551086], [10.78892612, 106.69610596], [10.78954029, 106.69670105], [10.78947735, 106.69678497], [10.78947735, 106.69678497], [10.78947735, 106.69678497], [10.78947735, 106.69678497]],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var poly_line_d5745290fa27cadd246857dde20b2639 = L.polyline(
+                [[10.789477, 106.696783], [10.7921819, 106.6918383]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var circle_marker_adb57f0abc3025b600b6d1856200e05c = L.circleMarker(
+                [10.7921819, 106.6918383],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+        var popup_8ba29d023b01a0bb0ffb1cad34ea055f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_952bdc3bb5ff4a02bcde33e3bb760921 = $(`<div id="html_952bdc3bb5ff4a02bcde33e3bb760921" style="width: 100.0%; height: 100.0%;"><b>2. Bia kỷ niệm 10 năm giải phóng thành phố</b><br>Rating: 5.0★</div>`)[0];
+                popup_8ba29d023b01a0bb0ffb1cad34ea055f.setContent(html_952bdc3bb5ff4a02bcde33e3bb760921);
+            
+        
+
+        circle_marker_adb57f0abc3025b600b6d1856200e05c.bindPopup(popup_8ba29d023b01a0bb0ffb1cad34ea055f)
+        ;
+
+        
+    
+    
+            var poly_line_cfd4820bff634491a1e5993b40398dd1 = L.polyline(
+                [[10.7921819, 106.6918383], [10.792212, 106.69269]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var marker_b4ce07bcd4e43349295263e2228929f4 = L.marker(
+                [10.792212, 106.69269],
+                {
+}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var icon_cf9e879005ff0be002c05bc66f0e265c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eb9e21b7ae571e49ddea136ec3007a03 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d99b2717c75a076bd45f530d90eca1c0 = $(`<div id="html_d99b2717c75a076bd45f530d90eca1c0" style="width: 100.0%; height: 100.0%;"><div style='width: 200px'><b>🚌 Lên trạm: Nguyễn Hữu Cầu</b><br>Bắt tuyến: 31<br>Đi đến: Khách sạn New world<br>Đi bộ ra trạm: 93m</div></div>`)[0];
+                popup_eb9e21b7ae571e49ddea136ec3007a03.setContent(html_d99b2717c75a076bd45f530d90eca1c0);
+            
+        
+
+        marker_b4ce07bcd4e43349295263e2228929f4.bindPopup(popup_eb9e21b7ae571e49ddea136ec3007a03)
+        ;
+
+        
+    
+    
+                marker_b4ce07bcd4e43349295263e2228929f4.setIcon(icon_cf9e879005ff0be002c05bc66f0e265c);
+            
+    
+            var poly_line_af9fb0766da841079c50ffd1c91f0e7f = L.polyline(
+                [[10.792210950738008, 106.69268836078598], [10.79221153, 106.69268799], [10.79221153, 106.69268799], [10.79221153, 106.69268799], [10.79221153, 106.69268799], [10.79215908, 106.69270325], [10.79193211, 106.69143677], [10.79177952, 106.69148254], [10.79160595, 106.69142151], [10.79108906, 106.69113159], [10.78940868, 106.69001007], [10.7890501, 106.69045258], [10.7889719, 106.69044495], [10.7889719, 106.69044495], [10.7889719, 106.69044495], [10.7889719, 106.69044495], [10.7889719, 106.69044495], [10.78897199485579, 106.69044500836102], [10.78897199485579, 106.69044500836102], [10.78903389, 106.69048309], [10.78814125, 106.69160461], [10.78724766, 106.69272614], [10.78717569304807, 106.6926513704135], [10.78717569304807, 106.6926513704135], [10.78717422, 106.69264984], [10.78717422, 106.69264984], [10.78717422, 106.69264984], [10.78717422, 106.69264984], [10.78724766, 106.69270325], [10.78664684, 106.69355774], [10.7859621, 106.69433594], [10.78535557, 106.6951828], [10.78463936, 106.69599152], [10.78393269, 106.69525146], [10.78336906, 106.69480133], [10.78290558, 106.69426727], [10.78298092, 106.69419098], [10.78298092, 106.69419098], [10.78298092, 106.69419098], [10.78298092, 106.69419098], [10.78298092, 106.69419098], [10.78298092, 106.69419098], [10.78290558, 106.6942749], [10.78218651, 106.69358826], [10.78146648, 106.69290161], [10.78118229, 106.69320679], [10.78112984, 106.69315338], [10.78112984, 106.69315338], [10.78112984, 106.69315338], [10.78112984, 106.69315338], [10.78112984, 106.69315338], [10.7811985, 106.6932373], [10.78056335, 106.69392395], [10.77992821, 106.69460297], [10.77984428, 106.69451904], [10.77984428, 106.69451904], [10.779844624199752, 106.69451939529796], [10.779844624199752, 106.69451939529796], [10.77993298, 106.6946106], [10.77945423, 106.69512939], [10.77897453, 106.69564819], [10.77849483, 106.69617462], [10.77801514, 106.69669342], [10.77753544, 106.69721222], [10.77705574, 106.69773102], [10.77659512, 106.6982193], [10.77613354, 106.69871521], [10.77605247, 106.69864655], [10.77605247, 106.69864655], [10.77605247, 106.69864655], [10.776052508791322, 106.6986465992493], [10.776052508791322, 106.6986465992493], [10.77611256, 106.69872284], [10.77581215, 106.69902039], [10.77536964, 106.69924927], [10.77490616, 106.69943237], [10.77444458, 106.69962311], [10.77398396, 106.69981384], [10.77395725, 106.69972229], [10.77395725, 106.69972229], [10.77395725, 106.69972229], [10.77395725, 106.69972229], [10.77395725, 106.69972229], [10.77395725, 106.69972229], [10.77395725, 106.69972229], [10.77399445, 106.69983673], [10.77335167, 106.70011139], [10.77270889, 106.70039368], [10.77207565, 106.70065308], [10.77142811, 106.70093536], [10.77141571, 106.70085144], [10.77141571, 106.70085144], [10.77141571, 106.70085144], [10.77141571, 106.70085144], [10.77141571, 106.70085144], [10.77141571, 106.70085144], [10.77141571, 106.70085144], [10.77141571, 106.70085144], [10.77142811, 106.70092773], [10.77113819, 106.70107269], [10.77121735, 106.69952393], [10.77125359, 106.69952393], [10.77125359, 106.69952393], [10.77125359, 106.69952393], [10.77125359, 106.69952393], [10.77125359, 106.69952393], [10.77125359, 106.69952393], [10.77125359, 106.69952393], [10.77125359, 106.69952393], [10.77125359, 106.69952393], [10.77119637, 106.6995163], [10.77114296, 106.69906616], [10.77140903, 106.69849396], [10.77167606, 106.69791412], [10.77140903, 106.69723511], [10.77116966, 106.69662476], [10.77121735, 106.69581604], [10.77128983, 106.69582367]],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var poly_line_39e3a5186b92f50425f7db8ea785cc0e = L.polyline(
+                [[10.77129, 106.695824], [10.7723301, 106.6955458]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var circle_marker_2dbbb8333e8b7a8e594ba14e95ef754a = L.circleMarker(
+                [10.7723301, 106.6955458],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+        var popup_db566fe358f5a4e1912b2d6836000cac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_58b8df8560c355d45f913cb9fc0f73ab = $(`<div id="html_58b8df8560c355d45f913cb9fc0f73ab" style="width: 100.0%; height: 100.0%;"><b>3. Bảo tháp Đền Bà</b><br>Rating: 5.0★</div>`)[0];
+                popup_db566fe358f5a4e1912b2d6836000cac.setContent(html_58b8df8560c355d45f913cb9fc0f73ab);
+            
+        
+
+        circle_marker_2dbbb8333e8b7a8e594ba14e95ef754a.bindPopup(popup_db566fe358f5a4e1912b2d6836000cac)
+        ;
+
+        
+    
+    
+            var poly_line_723c407c5e5fa014b3513e350a756730 = L.polyline(
+                [[10.7723301, 106.6955458], [10.769504, 106.695587]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var marker_794137f15ef0e152bc564aace4b237b9 = L.marker(
+                [10.769504, 106.695587],
+                {
+}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var icon_bbab217a886d90d4b59c50aff81a7bfe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_19f4adbec67ff13a1dd7154f00f324bd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7333a40f316bee241d325bfddc9c7a32 = $(`<div id="html_7333a40f316bee241d325bfddc9c7a32" style="width: 100.0%; height: 100.0%;"><div style='width: 200px'><b>🚌 Lên trạm: Trường Emst Thalmann</b><br>Bắt tuyến: 03<br>Đi đến: Bến Bạch Đằng<br>Đi bộ ra trạm: 314m</div></div>`)[0];
+                popup_19f4adbec67ff13a1dd7154f00f324bd.setContent(html_7333a40f316bee241d325bfddc9c7a32);
+            
+        
+
+        marker_794137f15ef0e152bc564aace4b237b9.bindPopup(popup_19f4adbec67ff13a1dd7154f00f324bd)
+        ;
+
+        
+    
+    
+                marker_794137f15ef0e152bc564aace4b237b9.setIcon(icon_bbab217a886d90d4b59c50aff81a7bfe);
+            
+    
+            var poly_line_bb5d387ac69752ed3bf1b94c401e913d = L.polyline(
+                [[10.769504013111597, 106.6955870508053], [10.76950359, 106.69558716], [10.76950359, 106.69558716], [10.76950359, 106.69558716], [10.76950359, 106.69558716], [10.76950359, 106.69558716], [10.76950359, 106.69558716], [10.76950359, 106.69558716], [10.7695837, 106.69557953], [10.76981544, 106.69617462], [10.76915169, 106.6964798], [10.76969433, 106.69697571], [10.77023697, 106.69747162], [10.77131748, 106.69842529], [10.77092171, 106.69922638], [10.77091122, 106.70025635], [10.77091122, 106.70025635], [10.77091122, 106.70025635], [10.77091122, 106.70025635], [10.77091122, 106.70025635], [10.77091122, 106.70025635], [10.770911132441563, 106.70025900436879], [10.770911132441563, 106.70025900436879], [10.77087501231341, 106.70135400040617], [10.77087501231341, 106.70135400040617], [10.77087498, 106.70135498], [10.77087498, 106.70135498], [10.77081108, 106.70199585], [10.77081108, 106.70199585], [10.770811016745343, 106.70199800049255], [10.770811016745343, 106.70199800049255], [10.77079582, 106.70251465], [10.770779705119935, 106.70303799091997], [10.770779705119935, 106.70303799091997], [10.77077961, 106.70304108], [10.77077961, 106.70304108], [10.770751, 106.70355225], [10.77072239, 106.70407104], [10.77072239, 106.70407104], [10.77072239, 106.70407104], [10.77072239, 106.70407104], [10.77074814, 106.70407104], [10.77073193, 106.70454407], [10.77024746, 106.70475769], [10.76976299, 106.70497894], [10.76949883, 106.70510864], [10.76943016, 106.70529175], [10.76948547, 106.70561218], [10.76953983, 106.70593262], [10.76959991, 106.70606995], [10.76972961, 106.7061615], [10.77054977, 106.70639038], [10.77071953, 106.70635986], [10.77099037, 106.70633698], [10.77161789, 106.70639038], [10.77224064, 106.70644379], [10.77286434, 106.70649719], [10.77348709, 106.7065506], [10.77410984, 106.706604], [10.774094608855638, 106.70665418478843]],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var poly_line_44e50f1696552308ec48ecd47ea03b73 = L.polyline(
+                [[10.774094, 106.706654], [10.775133, 106.7070959]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var circle_marker_32c842d51d3d4b282627547a92fdeb37 = L.circleMarker(
+                [10.775133, 106.7070959],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+        var popup_b02311b31899ad3461a930684d19fb58 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5535017e60b47be895ba0774cff7ecb6 = $(`<div id="html_5535017e60b47be895ba0774cff7ecb6" style="width: 100.0%; height: 100.0%;"><b>4. Saigon River Tour (Luxury Speed Boat Tours)</b><br>Rating: 5.0★</div>`)[0];
+                popup_b02311b31899ad3461a930684d19fb58.setContent(html_5535017e60b47be895ba0774cff7ecb6);
+            
+        
+
+        circle_marker_32c842d51d3d4b282627547a92fdeb37.bindPopup(popup_b02311b31899ad3461a930684d19fb58)
+        ;
+
+        
+    
+    
+            var poly_line_c8d760b58d78d17b655966959503c70a = L.polyline(
+                [[10.775133, 106.7070959], [10.774094, 106.706654]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var marker_f8784c55f77bbf0e7f729023570d33c1 = L.marker(
+                [10.774094, 106.706654],
+                {
+}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var icon_b12e08bec58d3922dbd555486adde2a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90151b6f7b0f83a8a83f12fac063d3e4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0e771c6955be2af87a7827c586bfb4c6 = $(`<div id="html_0e771c6955be2af87a7827c586bfb4c6" style="width: 100.0%; height: 100.0%;"><div style='width: 200px'><b>🚌 Lên trạm: Bến Bạch Đằng</b><br>Bắt tuyến: 01<br>Đi đến: Công Trường Mê Linh<br>Đi bộ ra trạm: 125m</div></div>`)[0];
+                popup_90151b6f7b0f83a8a83f12fac063d3e4.setContent(html_0e771c6955be2af87a7827c586bfb4c6);
+            
+        
+
+        marker_f8784c55f77bbf0e7f729023570d33c1.bindPopup(popup_90151b6f7b0f83a8a83f12fac063d3e4)
+        ;
+
+        
+    
+    
+                marker_f8784c55f77bbf0e7f729023570d33c1.setIcon(icon_b12e08bec58d3922dbd555486adde2a7);
+            
+    
+            var poly_line_611eb107ec4b0cc7b253e13ba19f882d = L.polyline(
+                [[10.774094608855638, 106.70665418478843], [10.77409363, 106.70665741], [10.77409363, 106.70665741], [10.77409363, 106.70665741], [10.77409363, 106.70665741], [10.77411556, 106.70664978], [10.77409935, 106.70661163], [10.77487469, 106.70666504], [10.77564907, 106.70671844], [10.77582264, 106.70659637], [10.77583313, 106.70631409], [10.77570152, 106.70607758], [10.77595997, 106.70578766], [10.77599716, 106.70582581], [10.77599716, 106.70582581], [10.77599716, 106.70582581], [10.775995224967877, 106.70582346422702]],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var poly_line_ae2ed2fb529c65f93f5cbab0caa4b8d8 = L.polyline(
+                [[10.775997, 106.705822], [10.775133, 106.7070959]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var circle_marker_e5315a378985df1d4695ce2cc61f818a = L.circleMarker(
+                [10.775133, 106.7070959],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+        var popup_d856026d51a7347d4d39a0fef7a90e1b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c10a067db09c9afc744c46655304b4de = $(`<div id="html_c10a067db09c9afc744c46655304b4de" style="width: 100.0%; height: 100.0%;"><b>5. Saigon River Sightseeing</b><br>Rating: 4.9★</div>`)[0];
+                popup_d856026d51a7347d4d39a0fef7a90e1b.setContent(html_c10a067db09c9afc744c46655304b4de);
+            
+        
+
+        circle_marker_e5315a378985df1d4695ce2cc61f818a.bindPopup(popup_d856026d51a7347d4d39a0fef7a90e1b)
+        ;
+
+        
+    
+    
+            var poly_line_39de0a94b9a90ccac23cf371c071ff07 = L.polyline(
+                [[10.775133, 106.7070959], [10.774094, 106.706654]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var marker_7911b04076690917b0c3779c9d1c3a94 = L.marker(
+                [10.774094, 106.706654],
+                {
+}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var icon_e4f2d79ee4f17de74079e4664f3b5462 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0eb9673c9d1565a442e8ab4847b3cebf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d33f62dac4d5e9a7ce024668af7ef316 = $(`<div id="html_d33f62dac4d5e9a7ce024668af7ef316" style="width: 100.0%; height: 100.0%;"><div style='width: 200px'><b>🚌 Lên trạm: Bến Bạch Đằng</b><br>Bắt tuyến: 01<br>Đi đến: Công Trường Mê Linh<br>Đi bộ ra trạm: 125m</div></div>`)[0];
+                popup_0eb9673c9d1565a442e8ab4847b3cebf.setContent(html_d33f62dac4d5e9a7ce024668af7ef316);
+            
+        
+
+        marker_7911b04076690917b0c3779c9d1c3a94.bindPopup(popup_0eb9673c9d1565a442e8ab4847b3cebf)
+        ;
+
+        
+    
+    
+                marker_7911b04076690917b0c3779c9d1c3a94.setIcon(icon_e4f2d79ee4f17de74079e4664f3b5462);
+            
+    
+            var poly_line_aa97c601f3d141ef9f5b9cc3d7cc67a2 = L.polyline(
+                [[10.774094608855638, 106.70665418478843], [10.77409363, 106.70665741], [10.77409363, 106.70665741], [10.77409363, 106.70665741], [10.77409363, 106.70665741], [10.77411556, 106.70664978], [10.77409935, 106.70661163], [10.77487469, 106.70666504], [10.77564907, 106.70671844], [10.77582264, 106.70659637], [10.77583313, 106.70631409], [10.77570152, 106.70607758], [10.77595997, 106.70578766], [10.77599716, 106.70582581], [10.77599716, 106.70582581], [10.77599716, 106.70582581], [10.775995224967877, 106.70582346422702]],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var poly_line_e7fa2e2f58690b45b76a34307bc001a1 = L.polyline(
+                [[10.775997, 106.705822], [10.7752474, 106.7061754]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var circle_marker_88eb69c7467ea49e2782e23548c9a7c8 = L.circleMarker(
+                [10.7752474, 106.7061754],
+                {"bubblingMouseEvents": true, "color": "#e377c2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e377c2", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+        var popup_9cb4b82edbcd5d24036d9d086f52ebc6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5c76f0ad98cbdd8d62baccca56be160 = $(`<div id="html_a5c76f0ad98cbdd8d62baccca56be160" style="width: 100.0%; height: 100.0%;"><b>6. Công viên Mê Linh</b><br>Rating: 4.4★</div>`)[0];
+                popup_9cb4b82edbcd5d24036d9d086f52ebc6.setContent(html_a5c76f0ad98cbdd8d62baccca56be160);
+            
+        
+
+        circle_marker_88eb69c7467ea49e2782e23548c9a7c8.bindPopup(popup_9cb4b82edbcd5d24036d9d086f52ebc6)
+        ;
+
+        
+    
+    
+            var poly_line_b9e184c9391b549da87c3355c68013fc = L.polyline(
+                [[10.7752474, 106.7061754], [10.775997, 106.705822]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var marker_118101bc949d3e90320f667e3eeb21ba = L.marker(
+                [10.775997, 106.705822],
+                {
+}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var icon_a492db4c3e785b54aaefc2b05052aa96 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e1fc56ebd44e3fb30fd41f716dce006d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b126cbd6312c70b83f99757566058c9c = $(`<div id="html_b126cbd6312c70b83f99757566058c9c" style="width: 100.0%; height: 100.0%;"><div style='width: 200px'><b>🚌 Lên trạm: Công Trường Mê Linh</b><br>Bắt tuyến: 45<br>Đi đến: Bệnh viện Nhi Đồng 2<br>Đi bộ ra trạm: 91m</div></div>`)[0];
+                popup_e1fc56ebd44e3fb30fd41f716dce006d.setContent(html_b126cbd6312c70b83f99757566058c9c);
+            
+        
+
+        marker_118101bc949d3e90320f667e3eeb21ba.bindPopup(popup_e1fc56ebd44e3fb30fd41f716dce006d)
+        ;
+
+        
+    
+    
+                marker_118101bc949d3e90320f667e3eeb21ba.setIcon(icon_a492db4c3e785b54aaefc2b05052aa96);
+            
+    
+            var poly_line_218712bdbd65b332e41263413b858761 = L.polyline(
+                [[10.775995231794695, 106.7058234364254], [10.77595997, 106.70578003], [10.77649021, 106.70518494], [10.7770195, 106.70458984], [10.7774992, 106.7040329], [10.77800465, 106.7035141], [10.778030878194844, 106.7035590710397], [10.778030878194844, 106.7035590710397], [10.77803135, 106.70355988], [10.77803135, 106.70355988], [10.77803135, 106.70355988], [10.77803135, 106.70355988], [10.77803135, 106.70355988], [10.77803135, 106.70355988], [10.77803135, 106.70355988], [10.77803135, 106.70355988], [10.77803135, 106.70355988], [10.77803135, 106.70355988], [10.77803135, 106.70355988], [10.77799416, 106.70352173], [10.77846813, 106.70300293], [10.77892685, 106.70249939], [10.77938271, 106.70198822], [10.77984905, 106.70149231], [10.77988052, 106.70153809], [10.77988052, 106.70153809], [10.77988052, 106.70153809], [10.77988052, 106.70153809], [10.77988052, 106.70153809], [10.77988052, 106.70153809], [10.77988052, 106.70153809], [10.779881768956944, 106.7015366821903]],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#1f77b4", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var poly_line_ef7ecf819b7882e7dd650d80071e4227 = L.polyline(
+                [[10.779881, 106.701536], [10.7759656, 106.6996476]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "4,4", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+            var circle_marker_65657a3d02892e0613224b653e190dbb = L.circleMarker(
+                [10.7759656, 106.6996476],
+                {"bubblingMouseEvents": true, "color": "#7f7f7f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f7f", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
+            ).addTo(map_fbc474386156bc6080712d40f7f56497);
+        
+    
+        var popup_6d5742511554a3ab454aefcf4b87751f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_653a7adfd0c0275c0e9172649aa3fce5 = $(`<div id="html_653a7adfd0c0275c0e9172649aa3fce5" style="width: 100.0%; height: 100.0%;"><b>7. Museum of Ho Chi Minh City</b><br>Rating: 4.2★</div>`)[0];
+                popup_6d5742511554a3ab454aefcf4b87751f.setContent(html_653a7adfd0c0275c0e9172649aa3fce5);
+            
+        
+
+        circle_marker_65657a3d02892e0613224b653e190dbb.bindPopup(popup_6d5742511554a3ab454aefcf4b87751f)
+        ;
+
+        
+    
+</script>
+</html>

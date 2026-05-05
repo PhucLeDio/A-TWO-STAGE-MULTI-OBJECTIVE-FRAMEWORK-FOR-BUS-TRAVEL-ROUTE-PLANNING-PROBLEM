@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_c89e67424ee6ed1a7a6411b7119347bb {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; bottom: 10px; left: 10px; width: 300px; background: white;
+                border:2px solid gray; z-index:9999; font-size:14px; padding:10px; border-radius:10px;">
+        <b>Khách 7 | Tuyến k=10</b><br>
+        Điểm hài lòng: <b>40.6</b><br>
+        Thời gian: <b>475.7 phút</b><br>
+        Số điểm: <b>10</b><br>
+        Tổng đi bộ: <b>1152m</b> (trung bình 115m/điểm)
+    </div>
+    
+    
+            <div class="folium-map" id="map_c89e67424ee6ed1a7a6411b7119347bb" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_c89e67424ee6ed1a7a6411b7119347bb = L.map(
+                "map_c89e67424ee6ed1a7a6411b7119347bb",
+                {
+                    center: [10.727550869581869, 106.64563633644391],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ab12088a5067b6c0d817a08653836deb = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ab12088a5067b6c0d817a08653836deb.addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+            var marker_53ba8f38ef65f49c51aa08f46f6990cc = L.marker(
+                [10.727550869581869, 106.64563633644391],
+                {
+}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+            var icon_0cd62acc5d8543a462e2fe667b4d849f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "user",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ec5ebf7e5b9400d9a24a75af0178bae5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7594fc992a53c8540459504eea5d9e5 = $(`<div id="html_f7594fc992a53c8540459504eea5d9e5" style="width: 100.0%; height: 100.0%;"><b>Khách hàng 7</b><br>Bắt đầu hành trình</div>`)[0];
+                popup_ec5ebf7e5b9400d9a24a75af0178bae5.setContent(html_f7594fc992a53c8540459504eea5d9e5);
+            
+        
+
+        marker_53ba8f38ef65f49c51aa08f46f6990cc.bindPopup(popup_ec5ebf7e5b9400d9a24a75af0178bae5)
+        ;
+
+        
+    
+    
+                marker_53ba8f38ef65f49c51aa08f46f6990cc.setIcon(icon_0cd62acc5d8543a462e2fe667b4d849f);
+            
+    
+            var circle_marker_ce4b694975714582da83192aecf440f8 = L.circleMarker(
+                [10.7733531, 106.7038615],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+        var popup_75fb0eea9cc718397361ff3cfc2948b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd7c2f86fb5b33be428a2983db7e3d34 = $(`<div id="html_fd7c2f86fb5b33be428a2983db7e3d34" style="width: 100.0%; height: 100.0%;"><b>1. Be An Vegetarian Bistro</b><br>Rating: 4.8 ★<br>Thời gian tham quan: 60 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Nhà Hát Thành Phố - 127-129 - Đồng Khởi - Phường Bến Nghé<br>Đi bộ: <span style='color:red'><b>226m</b></span></div>`)[0];
+                popup_75fb0eea9cc718397361ff3cfc2948b5.setContent(html_fd7c2f86fb5b33be428a2983db7e3d34);
+            
+        
+
+        circle_marker_ce4b694975714582da83192aecf440f8.bindPopup(popup_75fb0eea9cc718397361ff3cfc2948b5)
+        ;
+
+        
+    
+    
+            var marker_5b86610a337f737320ede29c15b080af = L.marker(
+                [10.775378, 106.7036766],
+                {
+}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+            var icon_9392f8632bb79280439d8ae977106a1a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_052ff3a80aa07a8b288f91b2b57e46f9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c853f433b45c874ec4998f059d24c169 = $(`<div id="html_c853f433b45c874ec4998f059d24c169" style="width: 100.0%; height: 100.0%;">Trạm 183<br>Nhà Hát Thành Phố - 127-129 - Đồng Khởi - Phường Bến Nghé<br>→ Be An Vegetarian Bistro</div>`)[0];
+                popup_052ff3a80aa07a8b288f91b2b57e46f9.setContent(html_c853f433b45c874ec4998f059d24c169);
+            
+        
+
+        marker_5b86610a337f737320ede29c15b080af.bindPopup(popup_052ff3a80aa07a8b288f91b2b57e46f9)
+        ;
+
+        
+    
+    
+                marker_5b86610a337f737320ede29c15b080af.setIcon(icon_9392f8632bb79280439d8ae977106a1a);
+            
+    
+            var circle_marker_320f006186b6da93e1de93b6a897b939 = L.circleMarker(
+                [10.7733728, 106.7038441],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+        var popup_50695847cf81784aa46a931e3be0e2ef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f5a22402b1946a04f2040fac2b41fb5f = $(`<div id="html_f5a22402b1946a04f2040fac2b41fb5f" style="width: 100.0%; height: 100.0%;"><b>2. Saigon Garden</b><br>Rating: 4.2 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Nhà Hát Thành Phố - 127-129 - Đồng Khởi - Phường Bến Nghé<br>Đi bộ: <span style='color:red'><b>223m</b></span></div>`)[0];
+                popup_50695847cf81784aa46a931e3be0e2ef.setContent(html_f5a22402b1946a04f2040fac2b41fb5f);
+            
+        
+
+        circle_marker_320f006186b6da93e1de93b6a897b939.bindPopup(popup_50695847cf81784aa46a931e3be0e2ef)
+        ;
+
+        
+    
+    
+            var marker_b1c3f0b00457cddc075ecd260e6161f8 = L.marker(
+                [10.775378, 106.7036766],
+                {
+}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+            var icon_b031aae9fa6fdcfaf95e4d44d5a26f02 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_072ee8abe3f1742c2997772dc9cea82e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f5d08ebccc86f8e79c7758b7478c14c7 = $(`<div id="html_f5d08ebccc86f8e79c7758b7478c14c7" style="width: 100.0%; height: 100.0%;">Trạm 183<br>Nhà Hát Thành Phố - 127-129 - Đồng Khởi - Phường Bến Nghé<br>→ Saigon Garden</div>`)[0];
+                popup_072ee8abe3f1742c2997772dc9cea82e.setContent(html_f5d08ebccc86f8e79c7758b7478c14c7);
+            
+        
+
+        marker_b1c3f0b00457cddc075ecd260e6161f8.bindPopup(popup_072ee8abe3f1742c2997772dc9cea82e)
+        ;
+
+        
+    
+    
+                marker_b1c3f0b00457cddc075ecd260e6161f8.setIcon(icon_b031aae9fa6fdcfaf95e4d44d5a26f02);
+            
+    
+            var circle_marker_e862d86d275042b5aec92c5b06313a07 = L.circleMarker(
+                [10.771202, 106.703851],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+        var popup_c10f63a0fcee1252703137c4ba5e107c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_256d82bfc6be557c93d1de83944d443c = $(`<div id="html_256d82bfc6be557c93d1de83944d443c" style="width: 100.0%; height: 100.0%;"><b>3. Phương Hà Shop</b><br>Rating: 4.2 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Trạm Trung Chuyển Trên Đường Hàm Nghi - Hàm Nghi 2 - Hàm Nghi - Phường Bến Thành<br>Đi bộ: <span style='color:red'><b>84m</b></span></div>`)[0];
+                popup_c10f63a0fcee1252703137c4ba5e107c.setContent(html_256d82bfc6be557c93d1de83944d443c);
+            
+        
+
+        circle_marker_e862d86d275042b5aec92c5b06313a07.bindPopup(popup_c10f63a0fcee1252703137c4ba5e107c)
+        ;
+
+        
+    
+    
+            var marker_24fbd1a0d3701b7c6dd978dd77999042 = L.marker(
+                [10.7710122, 106.7031053],
+                {
+}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+            var icon_21ef5b5d4b0752b85b40b677597744b0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c546da2eadf61ff81d3138130ebeb5d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d99ac1137f8918ea926b2ef96b57eae = $(`<div id="html_7d99ac1137f8918ea926b2ef96b57eae" style="width: 100.0%; height: 100.0%;">Trạm 707<br>Trạm Trung Chuyển Trên Đường Hàm Nghi - Hàm Nghi 2 - Hàm Nghi - Phường Bến Thành<br>→ Phương Hà Shop</div>`)[0];
+                popup_c546da2eadf61ff81d3138130ebeb5d6.setContent(html_7d99ac1137f8918ea926b2ef96b57eae);
+            
+        
+
+        marker_24fbd1a0d3701b7c6dd978dd77999042.bindPopup(popup_c546da2eadf61ff81d3138130ebeb5d6)
+        ;
+
+        
+    
+    
+                marker_24fbd1a0d3701b7c6dd978dd77999042.setIcon(icon_21ef5b5d4b0752b85b40b677597744b0);
+            
+    
+            var circle_marker_a53356df63c8b0081ab4be637e0e41a4 = L.circleMarker(
+                [10.7712005, 106.7038151],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+        var popup_f958b3f872a444a1f3bc2ba3d8c7c993 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_695650b96cfc2a258bbb4bfc517144fb = $(`<div id="html_695650b96cfc2a258bbb4bfc517144fb" style="width: 100.0%; height: 100.0%;"><b>4. Cửa Hàng Thái Hòa Grocery</b><br>Rating: 4.3 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Trạm Trung Chuyển Trên Đường Hàm Nghi - Hàm Nghi 2 - Hàm Nghi - Phường Bến Thành<br>Đi bộ: <span style='color:red'><b>80m</b></span></div>`)[0];
+                popup_f958b3f872a444a1f3bc2ba3d8c7c993.setContent(html_695650b96cfc2a258bbb4bfc517144fb);
+            
+        
+
+        circle_marker_a53356df63c8b0081ab4be637e0e41a4.bindPopup(popup_f958b3f872a444a1f3bc2ba3d8c7c993)
+        ;
+
+        
+    
+    
+            var marker_c1141a81a1d0270a53c27ba32ef8e09a = L.marker(
+                [10.7710122, 106.7031053],
+                {
+}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+            var icon_1d4805ae934f488b680683c3be597d94 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_55ef72916965d54d86a97b4e075c6256 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_63b776755d9f2c1b989665ca71487b0f = $(`<div id="html_63b776755d9f2c1b989665ca71487b0f" style="width: 100.0%; height: 100.0%;">Trạm 707<br>Trạm Trung Chuyển Trên Đường Hàm Nghi - Hàm Nghi 2 - Hàm Nghi - Phường Bến Thành<br>→ Cửa Hàng Thái Hòa Grocery</div>`)[0];
+                popup_55ef72916965d54d86a97b4e075c6256.setContent(html_63b776755d9f2c1b989665ca71487b0f);
+            
+        
+
+        marker_c1141a81a1d0270a53c27ba32ef8e09a.bindPopup(popup_55ef72916965d54d86a97b4e075c6256)
+        ;
+
+        
+    
+    
+                marker_c1141a81a1d0270a53c27ba32ef8e09a.setIcon(icon_1d4805ae934f488b680683c3be597d94);
+            
+    
+            var circle_marker_cafc33c4f65fd6c0a506701cd10d03a9 = L.circleMarker(
+                [10.7723708, 106.702818],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+        var popup_310ea4afd747723a33b94d83b85d4336 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ddc494794c8ef4eccd9516ba143f1fbf = $(`<div id="html_ddc494794c8ef4eccd9516ba143f1fbf" style="width: 100.0%; height: 100.0%;"><b>5. Street Market</b><br>Rating: 4.4 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Điểm Trung Chuyển Hàm Nghi<br>Đi bộ: <span style='color:red'><b>113m</b></span></div>`)[0];
+                popup_310ea4afd747723a33b94d83b85d4336.setContent(html_ddc494794c8ef4eccd9516ba143f1fbf);
+            
+        
+
+        circle_marker_cafc33c4f65fd6c0a506701cd10d03a9.bindPopup(popup_310ea4afd747723a33b94d83b85d4336)
+        ;
+
+        
+    
+    
+            var marker_7f22d7ec28f12ae982aabf067cf91dee = L.marker(
+                [10.771359, 106.702691],
+                {
+}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+            var icon_234ca26f9b0b7b1d588a0ed9156466fe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ab3f83f4944c3cd9512b367c272b5d75 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc4f7dc012bfe230e05130041c53a011 = $(`<div id="html_fc4f7dc012bfe230e05130041c53a011" style="width: 100.0%; height: 100.0%;">Trạm 533<br>Điểm Trung Chuyển Hàm Nghi<br>→ Street Market</div>`)[0];
+                popup_ab3f83f4944c3cd9512b367c272b5d75.setContent(html_fc4f7dc012bfe230e05130041c53a011);
+            
+        
+
+        marker_7f22d7ec28f12ae982aabf067cf91dee.bindPopup(popup_ab3f83f4944c3cd9512b367c272b5d75)
+        ;
+
+        
+    
+    
+                marker_7f22d7ec28f12ae982aabf067cf91dee.setIcon(icon_234ca26f9b0b7b1d588a0ed9156466fe);
+            
+    
+            var circle_marker_bdb6952a7b3de56370fa0a869a711b0f = L.circleMarker(
+                [10.7733994, 106.7016602],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+        var popup_554e86cb536508f8c710c626ef9b0f0c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_922d6802ff80248f3265fcbdb246ebfc = $(`<div id="html_922d6802ff80248f3265fcbdb246ebfc" style="width: 100.0%; height: 100.0%;"><b>6. SRI THENDAYUTHAPANI TEMPLE</b><br>Rating: 4.2 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Đền Thờ Ấn Giáo Pasteur - Đền Thờ Ấn Giáo - Pasteur<br>Đi bộ: <span style='color:red'><b>33m</b></span></div>`)[0];
+                popup_554e86cb536508f8c710c626ef9b0f0c.setContent(html_922d6802ff80248f3265fcbdb246ebfc);
+            
+        
+
+        circle_marker_bdb6952a7b3de56370fa0a869a711b0f.bindPopup(popup_554e86cb536508f8c710c626ef9b0f0c)
+        ;
+
+        
+    
+    
+            var marker_fb8b15bca6e2ba6bb02969ad1b618080 = L.marker(
+                [10.7735415, 106.7013888],
+                {
+}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+            var icon_e2c58bfa98557ae5e0042f5542900662 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ccf52e3f7aba8dfcc4f275ee7ec3627b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7b1628343f7bbff7c746ab559900a39 = $(`<div id="html_e7b1628343f7bbff7c746ab559900a39" style="width: 100.0%; height: 100.0%;">Trạm 82<br>Đền Thờ Ấn Giáo Pasteur - Đền Thờ Ấn Giáo - Pasteur<br>→ SRI THENDAYUTHAPANI TEMPLE</div>`)[0];
+                popup_ccf52e3f7aba8dfcc4f275ee7ec3627b.setContent(html_e7b1628343f7bbff7c746ab559900a39);
+            
+        
+
+        marker_fb8b15bca6e2ba6bb02969ad1b618080.bindPopup(popup_ccf52e3f7aba8dfcc4f275ee7ec3627b)
+        ;
+
+        
+    
+    
+                marker_fb8b15bca6e2ba6bb02969ad1b618080.setIcon(icon_e2c58bfa98557ae5e0042f5542900662);
+            
+    
+            var circle_marker_9a50c3cb9fb5f174e836aa8e46877661 = L.circleMarker(
+                [10.7712783, 106.7003349],
+                {"bubblingMouseEvents": true, "color": "#e377c2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e377c2", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+        var popup_5a5fe9396795fcd83d261576304c06be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_279ce55fe86616114ca53770c8adc0e5 = $(`<div id="html_279ce55fe86616114ca53770c8adc0e5" style="width: 100.0%; height: 100.0%;"><b>7. Công ty cổ phần Landmark Holding</b><br>Rating: 2.3 ★<br>Thời gian tham quan: 30 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Trạm Trung Chuyển Trên Đường Hàm Nghi - Hàm Nghi 10 (134) - Hàm Nghi - Phường Bến Thành<br>Đi bộ: <span style='color:red'><b>27m</b></span></div>`)[0];
+                popup_5a5fe9396795fcd83d261576304c06be.setContent(html_279ce55fe86616114ca53770c8adc0e5);
+            
+        
+
+        circle_marker_9a50c3cb9fb5f174e836aa8e46877661.bindPopup(popup_5a5fe9396795fcd83d261576304c06be)
+        ;
+
+        
+    
+    
+            var marker_669c05370fc62acdc0825ddd705d0fdc = L.marker(
+                [10.7712128, 106.7000887],
+                {
+}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+            var icon_7bf26e75849e57bd3c59cb9787cf0140 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_009c522a1294e4e42324db5d16234e05 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1bd404cb309eb959c8a2b1ddee07a106 = $(`<div id="html_1bd404cb309eb959c8a2b1ddee07a106" style="width: 100.0%; height: 100.0%;">Trạm 83<br>Trạm Trung Chuyển Trên Đường Hàm Nghi - Hàm Nghi 10 (134) - Hàm Nghi - Phường Bến Thành<br>→ Công ty cổ phần Landmark Holding</div>`)[0];
+                popup_009c522a1294e4e42324db5d16234e05.setContent(html_1bd404cb309eb959c8a2b1ddee07a106);
+            
+        
+
+        marker_669c05370fc62acdc0825ddd705d0fdc.bindPopup(popup_009c522a1294e4e42324db5d16234e05)
+        ;
+
+        
+    
+    
+                marker_669c05370fc62acdc0825ddd705d0fdc.setIcon(icon_7bf26e75849e57bd3c59cb9787cf0140);
+            
+    
+            var circle_marker_137508f4357462c008db0e49fff61916 = L.circleMarker(
+                [10.7709358, 106.6972259],
+                {"bubblingMouseEvents": true, "color": "#7f7f7f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f7f", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+        var popup_a6aea71d2b0cc17ec7ae2fa67fd373ab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b7e48560c10adb41c723eabb2f49014c = $(`<div id="html_b7e48560c10adb41c723eabb2f49014c" style="width: 100.0%; height: 100.0%;"><b>8. Công viên Bến Thành</b><br>Rating: 4.1 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Ben Thanh Station<br>Đi bộ: <span style='color:red'><b>31m</b></span></div>`)[0];
+                popup_a6aea71d2b0cc17ec7ae2fa67fd373ab.setContent(html_b7e48560c10adb41c723eabb2f49014c);
+            
+        
+
+        circle_marker_137508f4357462c008db0e49fff61916.bindPopup(popup_a6aea71d2b0cc17ec7ae2fa67fd373ab)
+        ;
+
+        
+    
+    
+            var marker_7cec56fcfda30c357eaad0d334f8afa3 = L.marker(
+                [10.770814, 106.6974889],
+                {
+}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+            var icon_93816ba3d152e0b0ae987b03c8c3fad2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_380d850e16f16d685fc7bc3446e068a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d03de6db6c8a155ffc5d74ed57cbb0ed = $(`<div id="html_d03de6db6c8a155ffc5d74ed57cbb0ed" style="width: 100.0%; height: 100.0%;">Trạm 160<br>Ben Thanh Station<br>→ Công viên Bến Thành</div>`)[0];
+                popup_380d850e16f16d685fc7bc3446e068a9.setContent(html_d03de6db6c8a155ffc5d74ed57cbb0ed);
+            
+        
+
+        marker_7cec56fcfda30c357eaad0d334f8afa3.bindPopup(popup_380d850e16f16d685fc7bc3446e068a9)
+        ;
+
+        
+    
+    
+                marker_7cec56fcfda30c357eaad0d334f8afa3.setIcon(icon_93816ba3d152e0b0ae987b03c8c3fad2);
+            
+    
+            var circle_marker_5cf52531a54b7bb7eedffe21ce3f006c = L.circleMarker(
+                [10.7975395, 106.6751783],
+                {"bubblingMouseEvents": true, "color": "#bcbd22", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bcbd22", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+        var popup_39add4b80d381549e841cbdd5466969a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dcd1acbbe7d861185c791abfcaaca1fa = $(`<div id="html_dcd1acbbe7d861185c791abfcaaca1fa" style="width: 100.0%; height: 100.0%;"><b>9. Mien Dong Thao Coffee</b><br>Rating: 4.2 ★<br>Thời gian tham quan: 45 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Cổng Xe Lửa - 104 Nguyễn Văn Trỗi<br>Đi bộ: <span style='color:red'><b>188m</b></span></div>`)[0];
+                popup_39add4b80d381549e841cbdd5466969a.setContent(html_dcd1acbbe7d861185c791abfcaaca1fa);
+            
+        
+
+        circle_marker_5cf52531a54b7bb7eedffe21ce3f006c.bindPopup(popup_39add4b80d381549e841cbdd5466969a)
+        ;
+
+        
+    
+    
+            var marker_f3ebf8db7640db2e780bb7890c46a25c = L.marker(
+                [10.7968685, 106.6735953],
+                {
+}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+            var icon_373258efca77acdd22a324800b0e7801 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5b557c91a31c8e8f0cf19cc1f20deb70 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f4c36eee97280613af016b25c89af5e9 = $(`<div id="html_f4c36eee97280613af016b25c89af5e9" style="width: 100.0%; height: 100.0%;">Trạm 244<br>Cổng Xe Lửa - 104 Nguyễn Văn Trỗi<br>→ Mien Dong Thao Coffee</div>`)[0];
+                popup_5b557c91a31c8e8f0cf19cc1f20deb70.setContent(html_f4c36eee97280613af016b25c89af5e9);
+            
+        
+
+        marker_f3ebf8db7640db2e780bb7890c46a25c.bindPopup(popup_5b557c91a31c8e8f0cf19cc1f20deb70)
+        ;
+
+        
+    
+    
+                marker_f3ebf8db7640db2e780bb7890c46a25c.setIcon(icon_373258efca77acdd22a324800b0e7801);
+            
+    
+            var circle_marker_07dd579022b010284998b4ce2a501906 = L.circleMarker(
+                [10.7860624, 106.7078789],
+                {"bubblingMouseEvents": true, "color": "#17becf", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#17becf", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+        var popup_270c5f0e5f12d482e47453e9e843cef6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6c46d44e1765181dd02bee28a25f6e8 = $(`<div id="html_b6c46d44e1765181dd02bee28a25f6e8" style="width: 100.0%; height: 100.0%;"><b>10. Saigon Zoo - Khu Gấu Chó</b><br>Rating: 3.9 ★<br>Thời gian tham quan: 30 phút<br><br><b>Trạm xe buýt gần nhất:</b><br>Mầm Non Hoa Lư - 2A Nguyễn Hữu Cảnh<br>Đi bộ: <span style='color:red'><b>147m</b></span></div>`)[0];
+                popup_270c5f0e5f12d482e47453e9e843cef6.setContent(html_b6c46d44e1765181dd02bee28a25f6e8);
+            
+        
+
+        circle_marker_07dd579022b010284998b4ce2a501906.bindPopup(popup_270c5f0e5f12d482e47453e9e843cef6)
+        ;
+
+        
+    
+    
+            var marker_63564bc79bf6f3a3350e638d315c3747 = L.marker(
+                [10.7849321, 106.7085864],
+                {
+}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+            var icon_2957eb36b2025a6e19cb85cbdfb478d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_85d3cf76dd9157fff2b58d6343035b40 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d4f19e8bdef91606a3e5b41a471a4e1 = $(`<div id="html_0d4f19e8bdef91606a3e5b41a471a4e1" style="width: 100.0%; height: 100.0%;">Trạm 127<br>Mầm Non Hoa Lư - 2A Nguyễn Hữu Cảnh<br>→ Saigon Zoo - Khu Gấu Chó</div>`)[0];
+                popup_85d3cf76dd9157fff2b58d6343035b40.setContent(html_0d4f19e8bdef91606a3e5b41a471a4e1);
+            
+        
+
+        marker_63564bc79bf6f3a3350e638d315c3747.bindPopup(popup_85d3cf76dd9157fff2b58d6343035b40)
+        ;
+
+        
+    
+    
+                marker_63564bc79bf6f3a3350e638d315c3747.setIcon(icon_2957eb36b2025a6e19cb85cbdfb478d7);
+            
+    
+            var poly_line_9aece4f6943b1492f4730cb4a469ed46 = L.polyline(
+                [[10.727550869581869, 106.64563633644391], [10.7733531, 106.7038615], [10.7733728, 106.7038441], [10.771202, 106.703851], [10.7712005, 106.7038151], [10.7723708, 106.702818], [10.7733994, 106.7016602], [10.7712783, 106.7003349], [10.7709358, 106.6972259], [10.7975395, 106.6751783], [10.7860624, 106.7078789]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_c89e67424ee6ed1a7a6411b7119347bb);
+        
+    
+        var popup_5ac23fb46db066d51a1025efc29a1834 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1f46bcd393b2006df4c78529425e7b8a = $(`<div id="html_1f46bcd393b2006df4c78529425e7b8a" style="width: 100.0%; height: 100.0%;">Tuyến đường tối ưu</div>`)[0];
+                popup_5ac23fb46db066d51a1025efc29a1834.setContent(html_1f46bcd393b2006df4c78529425e7b8a);
+            
+        
+
+        poly_line_9aece4f6943b1492f4730cb4a469ed46.bindPopup(popup_5ac23fb46db066d51a1025efc29a1834)
+        ;
+
+        
+    
+</script>
+</html>
